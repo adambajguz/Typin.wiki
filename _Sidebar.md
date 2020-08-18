@@ -21,5 +21,10 @@
   * [Dependency injection](https://github.com/adambajguz/Typin/wiki/Dependency-injection)
   * [Unit testing](https://github.com/adambajguz/Typin/wiki/Unit-testing)
 
+ **Utilities**
+  * [ProgressTicker](https://github.com/adambajguz/Typin/wiki/Utilities-ProgressTicker)
+  * [TableUtils](https://github.com/adambajguz/Typin/wiki/Utilities-TableUtils)
+  * [TextUtils](https://github.com/adambajguz/Typin/wiki/Utilities-TextUtils)
+
 **Future**
   * [Roadmap](https://github.com/adambajguz/Typin/wiki/Roadmap)
