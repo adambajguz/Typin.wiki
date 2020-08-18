@@ -4,4 +4,5 @@
       * [Argument syntax](https://github.com/adambajguz/Typin/wiki/Argument-syntax)
       * [Value conversion](https://github.com/adambajguz/Typin/wiki/Value-conversion)
       * [Multiple commands](https://github.com/adambajguz/Typin/wiki/Multiple-commands)
+  * [Directives](https://github.com/adambajguz/Typin/wiki/Directives)
   * [Roadmap](https://github.com/adambajguz/Typin/wiki/Roadmap)
