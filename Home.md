@@ -2,6 +2,9 @@
 
 **Typin** is a simple to use, yet powerful framework for building both interactive command line applications and command line tools. It is build based on the code of [CliFx](https://github.com/Tyrrrz/CliFx).
 
+### Etymology
+Typin is made out of "Typ" for "Type" and "in" for "interactive". It's pronounced as "Typein".
+
 ## Setup
 
 Install the package via [NuGet](https://nuget.org/packages/Typin): `dotnet add package Typin`
