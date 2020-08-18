@@ -1,6 +1,8 @@
- **Documentation**
+ [**Home**](https://github.com/adambajguz/Typin/wiki/Home)
 
-  * [Getting started](https://github.com/adambajguz/Typin/wiki/Home)
+ **Getting started**
+
+  * [Typin concepts and basic app](https://github.com/adambajguz/Typin/wiki/Home)
   * [Commands](https://github.com/adambajguz/Typin/wiki/Commands)
       * [Binding arguments](https://github.com/adambajguz/Typin/wiki/Binding-arguments)
       * [Argument syntax](https://github.com/adambajguz/Typin/wiki/Argument-syntax)
@@ -9,6 +11,9 @@
   * [Interactive mode](https://github.com/adambajguz/Typin/wiki/Interactive-mode)
   * [Directives](https://github.com/adambajguz/Typin/wiki/Directives)
       * [Defining custom directives](https://github.com/adambajguz/Typin/wiki/Defining-custom-directives)
+
+ **Advanced features**
+
   * [Reporting errors](https://github.com/adambajguz/Typin/wiki/Reporting-errors)
   * [Exception handling](https://github.com/adambajguz/Typin/wiki/Exception-handling)
   * [Graceful cancellation](https://github.com/adambajguz/Typin/wiki/Graceful-cancellation)
