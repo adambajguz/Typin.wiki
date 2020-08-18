@@ -1,52 +1,19 @@
+### Welcome to the Typin wiki!
+
 **Typin** is a simple to use, yet powerful framework for building both interactive command line applications and command line tools. It is build based on the code of [CliFx](https://github.com/Tyrrrz/CliFx).
 
 ## Setup
 
 Install the package via [NuGet](https://nuget.org/packages/Typin): `dotnet add package Typin`
 
+## What next?
+
+See: [Typin concepts and basic app](https://github.com/adambajguz/Typin/wiki/Getting-started), advanced features, and [Roadmap](https://github.com/adambajguz/Typin/wiki/Roadmap)
+
 ![quick start animated](https://i.imgur.com/uouNh2u.gif)
 
-To turn your application into a command line interface you need to change your program's `Main` method so that it delegates execution to `CliApplication`.
+### Contribute
+There's still a good deal of work to be done to make Typin great. If you want to help, please comment on or open an issue, or contribute.
 
-The following code will create and run a default `CliApplication` that will resolve commands defined in the calling assembly. Using fluent interface provided by `CliApplicationBuilder` you can easily configure different aspects of your application.
-
-```c#
-public static class Program
-{
-    public static async Task<int> Main() =>
-        await new CliApplicationBuilder()
-            .AddCommandsFromThisAssembly()
-            .Build()
-            .RunAsync();
-}
-```
-
-It is also possible to use a startup class to configure application.
-
-```c#
-public static class Program
-{
-    public static async Task<int> Main() =>
-        await new CliApplicationBuilder()
-            .UseStartup<CliStartup>()
-            .Build()
-            .RunAsync();
-}
-
-public class CliStartup : ICliStartup
-{
-    public void ConfigureServices(IServiceCollection services)
-    {
-        // Register services
-        services.AddSingleton<ICustomService, CustomService>();
-    }
-
-    public void Configure(CliApplicationBuilder app)
-    {
-        app.AddCommandsFromThisAssembly()
-           .AddDirective<DebugDirective>()
-           .AddDirective<PreviewDirective>()
-           .UseInteractiveMode();
-    }
-}
-```
+### CliFx
+Since **Typin** has its roots in [CliFx](https://github.com/Tyrrrz/CliFx) you may also be interested in this simpler CLI Framework.
