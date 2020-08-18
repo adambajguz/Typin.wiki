@@ -18,6 +18,7 @@
   * [Exception handling](https://github.com/adambajguz/Typin/wiki/Exception-handling)
   * [Graceful cancellation](https://github.com/adambajguz/Typin/wiki/Graceful-cancellation)
   * [Dependency injection](https://github.com/adambajguz/Typin/wiki/Dependency-injection)
+  * [Unit testing](https://github.com/adambajguz/Typin/wiki/Unit-testing)
 
 **Future**
   * [Roadmap](https://github.com/adambajguz/Typin/wiki/Roadmap)
