@@ -1,4 +1,12 @@
-### Built-in and custom directives
+As described in [Argument syntax](https://github.com/adambajguz/Typin/wiki/Argument-syntax) arguments consist of four parts, first of which is for directives:
+
+```ini
+{directives} {command name} {parameters} {options}
+```
+
+Directives are used to modify the behavior of the whole applications. There are few build-in directives, but it's  also possible to define custom.
+
+### Built-in directives
 
 By default Typin provides 6 directives, i.e., `[debug]`, `[preview]`, `[>]`, `[.]`, `[..]`, and `[default]`. The last 4 directives are only for interactive mode. Directives are used to change the behaviour of the whole application, e.g., imagine you have an application that logs everything to a fiel, then you can add `[no-logging]` directive to disable logging for a command or whole interactive session.
 
