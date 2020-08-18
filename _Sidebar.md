@@ -1,4 +1,6 @@
-  * [Home](https://github.com/adambajguz/Typin/wiki/Home)
+ **Documentation**
+
+ * [Getting started](https://github.com/adambajguz/Typin/wiki/Getting started)
   * [Commands](https://github.com/adambajguz/Typin/wiki/Commands)
       * [Binding arguments](https://github.com/adambajguz/Typin/wiki/Binding-arguments)
       * [Argument syntax](https://github.com/adambajguz/Typin/wiki/Argument-syntax)
@@ -10,5 +12,6 @@
   * [Reporting errors](https://github.com/adambajguz/Typin/wiki/Reporting-errors)
   * [Exception handling](https://github.com/adambajguz/Typin/wiki/Exception-handling)
   * [Graceful cancellation](https://github.com/adambajguz/Typin/wiki/Graceful-cancellation)
-***
+
+**Future**
   * [Roadmap](https://github.com/adambajguz/Typin/wiki/Roadmap)
