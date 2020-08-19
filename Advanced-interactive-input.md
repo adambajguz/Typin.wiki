@@ -1,4 +1,6 @@
-In **interactive mode** by default advanced command input with command history and auto-completion is used.
+In **interactive mode** by default advanced command input with command history and auto-completion is used. 
+
+    Auto-completion is not suported in normal/tool mode.
 
 ## History
 
@@ -33,3 +35,5 @@ When advanced interactive input is used (`builder.UseInteractiveMode(useAdvanced
 | `Ctrl` + `→`         | Move cursor to the next word on the right.          |
 | `Ctrl` + `↑`         | Move backward in the history.                       |
 | `Ctrl` + `↓`         | Move forward in the history.                        |
+
+_**Acknowledgments:** [ReadLine](https://github.com/tonerdo/readline) library was an inspiration for history and auto-completion in Typin. Its source code was partial used and modified to fit into Typin._
