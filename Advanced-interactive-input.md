@@ -1,6 +1,6 @@
 In **interactive mode** by default advanced command input with command history and auto-completion is used. 
 
-> **Note:** Auto-completion is not suported in normal/tool mode.
+> **Note:** Auto-completion is not supported in normal/tool mode.
 
 ## History
 
