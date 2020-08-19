@@ -14,14 +14,18 @@ To used command auto-completion simply press `Tab` or `Shift + Tab` as in normal
 
 When advanced interactive input is used (`builder.UseInteractiveMode();` / `builder.UseInteractiveMode(useAdvancedInput: true);`) the default behaviour of the terminal is lost, e.g., Ctrl + Backspace won't delete a word on the left side of the cursor. To overcome this problem, Typin comes with its own shortcut/key/input handling system.
 
-| Key/Shortcut    | Action                                              |
-|-----------------|-----------------------------------------------------|
-| `Home`          | Moves cursor to the beginning of the line.          |
-| `End`           | Moves cursor to the end of the line.                |
-| `Tab`           | Start forward or next command line completion.      |
-| `Shift` + `Tab` | Start backward or previous command line completion. |
-| `Insert`        |               _currently not supported_ :(          | 
-| `Ctrl` + `←`    | Move cursor to the next word on the left.           |
-| `Ctrl` + `→`    | Move cursor to the next word on the right.          |
-| `Ctrl` + `↑`    | Move backward in the history.                       |
-| `Ctrl` + `↓`    | Move forward in the history.                        |
+| Key/Shortcut         | Action                                              |
+|----------------------|-----------------------------------------------------|
+| `Home`               | Moves cursor to the beginning of the line.          |
+| `End`                | Moves cursor to the end of the line.                |
+| `Backspace`          | Delete previous character.                          |
+| `Ctrl` + `Delete`    | Delete next character.                              |
+| `Ctrl` + `Backspace` | Delete previous word or whitespace.                 |
+| `Delete`             | Delete next word or whitespace.                     |
+| `Tab`                | Start forward or next command line completion.      |
+| `Shift` + `Tab`      | Start backward or previous command line completion. |
+| `Insert`             |               _currently not supported_ :(          | 
+| `Ctrl` + `←`         | Move cursor to the next word on the left.           |
+| `Ctrl` + `→`         | Move cursor to the next word on the right.          |
+| `Ctrl` + `↑`         | Move backward in the history.                       |
+| `Ctrl` + `↓`         | Move forward in the history.                        |
