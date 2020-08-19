@@ -19,7 +19,7 @@
   * [Exception handling](https://github.com/adambajguz/Typin/wiki/Exception-handling)
   * [Graceful cancellation](https://github.com/adambajguz/Typin/wiki/Graceful-cancellation)
   * [Dependency injection](https://github.com/adambajguz/Typin/wiki/Dependency-injection)
-  * [Input history and auto-completion](https://github.com/adambajguz/Typin/wiki/Input-history-and-auto-completion)
+  * [Advanced interactive input](https://github.com/adambajguz/Typin/wiki//Advanced-interactive-input)
   * [Unit testing](https://github.com/adambajguz/Typin/wiki/Unit-testing)
 
  **Utilities**
