@@ -18,13 +18,17 @@ When advanced interactive input is used (`builder.UseInteractiveMode();` / `buil
 |----------------------|-----------------------------------------------------|
 | `Home`               | Moves cursor to the beginning of the line.          |
 | `End`                | Moves cursor to the end of the line.                |
+| `Escape`             | Clear line.                                         |
+| `Enter`              | Line feed.                                          |
 | `Backspace`          | Delete previous character.                          |
+| `Delete`             | Delete next word or whitespace.                     |
 | `Ctrl` + `Delete`    | Delete next character.                              |
 | `Ctrl` + `Backspace` | Delete previous word or whitespace.                 |
-| `Delete`             | Delete next word or whitespace.                     |
 | `Tab`                | Start forward or next command line completion.      |
 | `Shift` + `Tab`      | Start backward or previous command line completion. |
-| `Insert`             |               _currently not supported_ :(          | 
+| `Insert`             |               _currently not supported_ :(          |
+| `←`                  | Go backward one character.                          |
+| `→`                  | Go forward one character.                           | 
 | `Ctrl` + `←`         | Move cursor to the next word on the left.           |
 | `Ctrl` + `→`         | Move cursor to the next word on the right.          |
 | `Ctrl` + `↑`         | Move backward in the history.                       |
