@@ -12,7 +12,7 @@ Method `UseInteractiveMode` automatically adds the following directives: `[defau
     builder.UseInteractiveMode(addScopeDirectives: false);
 ```
 
-  * If you wish to disable [history and auto completion](https://github.com/adambajguz/Typin/wiki/Input-history-and-auto-completion) set useAdvancedInput to false:
+  * If you wish to disable [history and auto completion](https://github.com/adambajguz/Typin/wiki/Advanced-interactive-input) set useAdvancedInput to false:
 
 ``` c#
     builder.UseInteractiveMode(useAdvancedInput: false);
