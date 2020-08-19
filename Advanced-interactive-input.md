@@ -12,7 +12,7 @@ To used command auto-completion simply press `Tab` or `Shift + Tab` as in normal
 
 ## Input handling
 
-When advanced interactive input is used (`builder.UseInteractiveMode();` / `builder.UseInteractiveMode(useAdvancedInput: true);`) the default behaviour of the terminal is lost, e.g., Ctrl + Backspace won't delete a word on the left side of the cursor. To overcome this problem, Typin comes with its own shortcut/key/input handling system.
+When advanced interactive input is used (`builder.UseInteractiveMode(useAdvancedInput: true);`) the default behaviour of the terminal is lost, e.g., Ctrl + Backspace won't delete a word on the left side of the cursor. To overcome this problem, Typin comes with its own shortcut/key/input handling system.
 
 | Key/Shortcut         | Action                                              |
 |----------------------|-----------------------------------------------------|
