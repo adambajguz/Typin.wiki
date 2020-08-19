@@ -1,6 +1,6 @@
 ### Welcome to the Typin wiki!
 
-**Typin** is a simple to use, yet powerful framework for building both interactive command line applications and command line tools. It is build based on the code of [CliFx](https://github.com/Tyrrrz/CliFx).
+**Typin** is a simple to use, yet powerful framework for building both interactive command line applications and command line tools. It is build based on the source code of [CliFx](https://github.com/Tyrrrz/CliFx).
 
 > **Etymology:** Typin is made out of "Typ" for "Type" and "in" for "interactively". It's pronounced as "Type in".
 
