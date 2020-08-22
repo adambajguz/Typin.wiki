@@ -1,8 +1,8 @@
-**Typin** provides an easy way to write functional tests for your commands thanks to the `IConsole` interface.
+**Typin** provides a convenient way to write functional tests for your applications, thanks to the `IConsole` interface. While a command running in production uses `SystemConsole` for console interactions (unless other is specified), you can rely on `VirtualConsole` in your tests to validate these interactions in a simulated environment.
 
-You can use `VirtualConsole` to replace the application's stdin, stdout and stderr with your own streams. It has multiple constructor overloads allowing you to specify the exact set of streams that you want. Streams which are not provided by you are replaced with stubs, i.e. `VirtualConsole` doesn't leak to `System.Console` in any way.
+When you initialize an instance of `VirtualConsole`, you can supply your own streams which will be used as the application's stdin, stdout, and stderr. You don't have to supply all of them, however, and any remaining streams will be substituted with a no-op stub.
 
-Let's assume you want to test a simple command such as this one.
+To illustrate how to use this, let's look at an example. Assume you want to test a simple command such as this one:
 
 ```c#
 [Command]
@@ -77,4 +77,16 @@ public async Task ConcatCommand_Test()
 }
 ```
 
-Note that Typin applications have access to underlying binary streams that allows them to write binary data directly. By using the approach outlined above, we're making the assumption that the application is only expected to produce text output.
+As a general recommendation, it's always more preferable to test at the application level. While you can validate your command's execution adequately simply by testing its `ExecuteAsync()` method, testing end-to-end also helps you catch bugs related to configuration, such as incorrect option names, parameter order, environment variable names, etc.
+
+Additionally, it's important to remember that commands in CliFx are not constrained to text and can produce binary data. In such cases, you can still use the above setup but call `GetBytes()` instead of `GetString()`:
+
+```c#
+// Act
+await app.RunAsync(args, envVars);
+
+// Assert
+Assert.That(stdOut.GetBytes(), Is.EqualTo(new byte[] {1, 2, 3, 4, 5}));
+```
+
+In some scenarios the binary data may be too large to load in-memory. If that's the case, it's recommended to use `VirtualConsole` directly with custom streams.
