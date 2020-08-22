@@ -10,7 +10,7 @@ Install the package via [NuGet](https://nuget.org/packages/Typin): `dotnet add p
 
 To turn your application into a command line interface you need to change your program's `Main` method so that it delegates execution to `CliApplication`.
 
-The following code will create and run a default `CliApplication` that will resolve commands defined in the calling assembly. Using fluent interface provided by `CliApplicationBuilder` you can easily configure different aspects of your application.
+The code below will create and run a default `CliApplication` that will resolve commands defined in the calling assembly. Using fluent interface provided by `CliApplicationBuilder` you can also easily configure different aspects of your application.
 
 ```c#
 public static class Program
