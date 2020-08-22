@@ -1,6 +1,6 @@
-Complex command line applications may have more than a single command in order to facilitate different workflows. In even more complex applications there may be multiple levels of commands, forming a hierarchy.
+Complex command line applications may have more than a single command in order to facilitate different workflows. In even more complex applications there may be multiple levels of commands, forming a hierarchy. 
 
-Whichever case it is, Typin takes care of everything for you. All you need to do is specify appropriate command names in the attributes:
+There is no limit to the number of commands or the level of their nesting. Once configured, the user can execute a specific command by typing its name before any other arguments, e.g. `myapp.exe cmd1 arg1 -p 42`. Whichever case it is, Typin takes care of everything for you. All you need to do is specify appropriate command names in the attributes:
 
 ```c#
 // Default command, i.e. command without a name
