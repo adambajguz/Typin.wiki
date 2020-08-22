@@ -8,14 +8,15 @@ public class CancellableCommand : ICommand
 {
     public async ValueTask ExecuteAsync(IConsole console)
     {
-        console.Output.WriteLine("Printed");
+        // Make the command cancellation-aware
+        var token = console.GetCancellationToken();
 
-        // Long-running cancellable operation that throws when canceled
-        await Task.Delay(Timeout.InfiniteTimeSpan, console.GetCancellationToken());
+        // Execute some long-running operation
+        await Task.Delay(Timespan.FromMinutes(10), token);
 
-        console.Output.WriteLine("Never printed");
+        console.Output.WriteLine("Done.");
     }
 }
 ```
 
-Keep in mind that a command may delay cancellation only once. If the user decides to press Ctrl+C again after the first time, the execution will be forcefully terminated.
+Keep in mind that a command may delay cancellation only once. If the user decides to send an interrupt signal (Ctrl+C etc.) again after the first time, the execution will be forcefully terminated regardless of whether the command is cancellation-aware.
