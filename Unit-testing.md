@@ -50,6 +50,35 @@ public async Task ConcatCommand_Test()
 }
 ```
 
+By substituting `IConsole` you can write your test cases like so:
+
+```c#
+// Integration test at the command level
+[Test]
+public async Task ConcatCommand_executes_successfully()
+{
+    // Arrange
+    // a) Manual streams creation
+    //await using var stdOut = new MemoryStream();
+    //var console = new VirtualConsole(output: stdOut);
+
+    // b) Using CreateBuffered
+    var (console, stdOut, _) = VirtualConsole.CreateBuffered();
+
+    var command = new ConcatCommand
+    {
+        Left = "foo",
+        Right = "bar"
+    };
+
+    // Act
+    await command.ExecuteAsync(console);
+
+    // Assert
+    Assert.That(stdOut.GetString(), Is.EqualTo("foo bar"));
+}
+```
+
 And if you want, you can also test the whole application in a similar fashion:
 
 ```c#
@@ -57,8 +86,12 @@ And if you want, you can also test the whole application in a similar fashion:
 public async Task ConcatCommand_Test()
 {
     // Arrange
+    // a) Manual streams creation
     await using var stdOut = new MemoryStream();
     var console = new VirtualConsole(output: stdOut);
+
+    // b) Using CreateBuffered
+    var (console, stdOut, _) = VirtualConsole.CreateBuffered();
 
     var app = new CliApplicationBuilder()
         .AddCommand(typeof(ConcatCommand))
@@ -70,10 +103,10 @@ public async Task ConcatCommand_Test()
 
     // Act
     await app.RunAsync(args, envVars);
-    var stdOutData = console.Output.Encoding.GetString(stdOut.ToArray());
+    //var stdOutData = console.Output.Encoding.GetString(stdOut.ToArray());
 
     // Assert
-    Assert.That(stdOutData, Is.EqualTo("foo bar"));
+    Assert.That(stdOut.GetString(), Is.EqualTo("foo bar"));
 }
 ```
 
