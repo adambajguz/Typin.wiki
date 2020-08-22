@@ -1,4 +1,6 @@
-An option can be configured to use the value of an environment variable as a fallback. If an option was not specified by the user, the value will be extracted from that environment variable instead. This also works on options which are marked as required.
+An option can be configured to use the value of an environment variable as a fallback. If the value for such an option is not directly specified in the arguments, it will be extracted from that environment variable instead.
+
+Here's an example of a required option that can be either provided directly or extracted from the environment:
 
 ```c#
 [Command]
