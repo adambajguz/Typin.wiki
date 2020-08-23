@@ -2,6 +2,8 @@
 
 ## Writing custom middlewares
 
+To define a middleware, just create a new class that implements the IMiddleware interface:
+
 ``` c#
 public sealed class CommandExecution : IMiddleware
 {
@@ -20,3 +22,5 @@ public sealed class CommandExecution : IMiddleware
     }
 }
 ```
+
+To implement ICommand, the class needs to define an HandleAsyncmethod. This is the method that gets by called Typin when the pipeline is executed.
