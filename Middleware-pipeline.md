@@ -16,7 +16,7 @@ public sealed class CommandExecution : IMiddleware
     {
         context.Console.Output.WriteLine("-- Before command execution --");
 
-        await next(context, cancellationToken);
+        await next();
 
         context.Console.Output.WriteLine("-- After command execution-- ");
     }
