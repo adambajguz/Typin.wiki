@@ -8,13 +8,8 @@
 To define a middleware, just create a new class that implements the IMiddleware interface:
 
 ``` c#
-public sealed class CommandExecution : IMiddleware
+public sealed class ExampleMiddleware : IMiddleware
 {
-    public CommandExecution()
-    {
-
-    }
-
     public async Task HandleAsync(ICliContext context, CommandPipelineHandlerDelegate next, CancellationToken cancellationToken)
     {
         context.Console.Output.WriteLine("-- Before command execution --");
@@ -27,3 +22,26 @@ public sealed class CommandExecution : IMiddleware
 ```
 
 To implement IMiddleware, the class needs to define an HandleAsync method. This is the method that gets by called Typin when the pipeline is executed.
+
+It is also possible to using dependency injection in IMiddleware implementation class, e.g.,
+
+``` c#
+public sealed class ExampleMiddleware : IMiddleware
+{
+    private readonly IConsole _console;
+
+    public ExampleMiddleware (IConsole console)
+    {
+        _console= console;
+    }
+
+    public async Task HandleAsync(ICliContext context, CommandPipelineHandlerDelegate next, CancellationToken cancellationToken)
+    {
+        context.Console.Output.WriteLine("-- Before command execution --");
+
+        await next();
+
+        context.Console.Output.WriteLine("-- After command execution-- ");
+    }
+}
+```
