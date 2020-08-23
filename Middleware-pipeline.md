@@ -21,7 +21,7 @@ public sealed class ExampleMiddleware : IMiddleware
 }
 ```
 
-To implement IMiddleware, the class needs to define an HandleAsync method. This is the method that gets by called Typin when the pipeline is executed.
+To implement `IMiddleware`, the class needs to define an `HandleAsync` method. This is the method that gets by called Typin when the pipeline is executed.
 
 It is also possible to using dependency injection in IMiddleware implementation class, e.g.,
 
