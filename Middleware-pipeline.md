@@ -25,4 +25,4 @@ public sealed class CommandExecution : IMiddleware
 }
 ```
 
-To implement ICommand, the class needs to define an HandleAsyncmethod. This is the method that gets by called Typin when the pipeline is executed.
+To implement IMiddleware, the class needs to define an HandleAsync method. This is the method that gets by called Typin when the pipeline is executed.
