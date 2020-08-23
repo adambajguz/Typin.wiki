@@ -32,7 +32,7 @@ public sealed class ExampleMiddleware : IMiddleware
 
     public ExampleMiddleware (IConsole console)
     {
-        _console= console;
+        _console = console;
     }
 
     public async Task HandleAsync(ICliContext context, CommandPipelineHandlerDelegate next, CancellationToken cancellationToken)
@@ -41,7 +41,7 @@ public sealed class ExampleMiddleware : IMiddleware
 
         await next();
 
-        context.Console.Output.WriteLine("-- After command execution-- ");
+        _console.Output.WriteLine("-- After command execution-- ");
     }
 }
 ```
