@@ -19,7 +19,7 @@
   * [Exception handling](https://github.com/adambajguz/Typin/wiki/Exception-handling)
   * [Graceful cancellation](https://github.com/adambajguz/Typin/wiki/Graceful-cancellation)
   * [Dependency injection](https://github.com/adambajguz/Typin/wiki/Dependency-injection)
-  * [Middleware](https://github.com/adambajguz/Typin/wiki/Middleware-pipeline)
+  * [Middleware pipeline](https://github.com/adambajguz/Typin/wiki/Middleware-pipeline)
   * [Advanced interactive input](https://github.com/adambajguz/Typin/wiki/Advanced-interactive-input)
   * [Unit testing](https://github.com/adambajguz/Typin/wiki/Unit-testing)
 
