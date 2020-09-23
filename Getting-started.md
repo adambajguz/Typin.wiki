@@ -1,4 +1,4 @@
-**Typin** is a simple to use, yet powerful framework for building both interactive command line applications and command line tools. It is build based on the code of [CliFx](https://github.com/Tyrrrz/CliFx). It supports an argument syntax which is based on the POSIX standard. Order of arguments is semantically important and it always goes like this:
+**Typin** is a simple to use, yet powerful framework for building both interactive command line applications and command line tools. It is build based on the code of [CliFx](https://github.com/Tyrrrz/CliFx). Its main goal is to provide an enjoyable, similar to ASP.NET Core, development experience when building command line applications. It supports an argument syntax which is based on the POSIX standard. Order of arguments is semantically important and it always goes like this:
 
     {directives} {command name} {parameters} {options}
 
