@@ -3,6 +3,8 @@
 \
 ![typin-middleware-pipeline](https://raw.githubusercontent.com/adambajguz/Typin/master/.img/typin-middleware-pipeline.png)
 
+Typin internal middlewares: `ResolveCommandSchema` -> `HandleVersionOption` -> `ResolveCommandInstance` -> `HandleInteractiveDirective` -> `HandleHelpOption` -> `HandleInteractiveCommands` -> `ExecuteCommand`.
+
 ## Writing custom middlewares
 
 To define a middleware, just create a new class that implements the IMiddleware interface:
