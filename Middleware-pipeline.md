@@ -3,7 +3,31 @@
 \
 ![typin-middleware-pipeline](https://raw.githubusercontent.com/adambajguz/Typin/master/.img/typin-middleware-pipeline.png)
 
-Typin internal middlewares: `ResolveCommandSchema` -> `HandleVersionOption` -> `ResolveCommandInstance` -> `HandleInteractiveDirective` -> `HandleHelpOption` -> `HandleInteractiveCommands` -> `ExecuteCommand`.
+**Default/Internal Typin middleware pipeline structure:**
+`ResolveCommandSchema` -> `HandleVersionOption` -> `ResolveCommandInstance` -> `HandleInteractiveDirective` -> `HandleHelpOption` -> `HandleInteractiveCommands` -> `ExecuteCommand`.
+
+**Default/Internal Typin middleware pipeline execution visualization:**
+```ini
+==============================================================================================================================
+ Middleware type name                                       | Assembly
+==============================================================================================================================
+ Typin.Internal.Pipeline.ResolveCommandSchema               | Typin, Version=2.0.0.0, Culture=neutral, PublicKeyToken=null
+ Typin.Internal.Pipeline.HandleVersionOption                | Typin, Version=2.0.0.0, Culture=neutral, PublicKeyToken=null
+ Typin.Internal.Pipeline.ResolveCommandInstance             | Typin, Version=2.0.0.0, Culture=neutral, PublicKeyToken=null
+ Typin.Internal.Pipeline.HandleInteractiveDirective         | Typin, Version=2.0.0.0, Culture=neutral, PublicKeyToken=null
+ Typin.Internal.Pipeline.HandleHelpOption                   | Typin, Version=2.0.0.0, Culture=neutral, PublicKeyToken=null
+ Typin.Internal.Pipeline.HandleInteractiveCommands          | Typin, Version=2.0.0.0, Culture=neutral, PublicKeyToken=null
+ Typin.Internal.Pipeline.ExecuteCommand                     | Typin, Version=2.0.0.0, Culture=neutral, PublicKeyToken=null
+ <PipelineTermination>                                      |
+ Typin.Internal.Pipeline.ExecuteCommand                     | Typin, Version=2.0.0.0, Culture=neutral, PublicKeyToken=null
+ Typin.Internal.Pipeline.HandleInteractiveCommands          | Typin, Version=2.0.0.0, Culture=neutral, PublicKeyToken=null
+ Typin.Internal.Pipeline.HandleHelpOption                   | Typin, Version=2.0.0.0, Culture=neutral, PublicKeyToken=null
+ Typin.Internal.Pipeline.HandleInteractiveDirective         | Typin, Version=2.0.0.0, Culture=neutral, PublicKeyToken=null
+ Typin.Internal.Pipeline.ResolveCommandInstance             | Typin, Version=2.0.0.0, Culture=neutral, PublicKeyToken=null
+ Typin.Internal.Pipeline.HandleVersionOption                | Typin, Version=2.0.0.0, Culture=neutral, PublicKeyToken=null
+ Typin.Internal.Pipeline.ResolveCommandSchema               | Typin, Version=2.0.0.0, Culture=neutral, PublicKeyToken=null
+==============================================================================================================================
+```
 
 ## Writing custom middlewares
 
