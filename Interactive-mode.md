@@ -4,7 +4,7 @@ An interactive mode is a special mode of application, which allows passing multi
     builder.UseInteractiveMode();
 ```
 
-Method `UseInteractiveMode` automatically adds the following directives: `[default]`, `[>]`, `[.]`, and `[..]`. 
+Method `UseInteractiveMode` automatically adds the following directives: `[!]`, `[>]`, `[.]`, and `[..]`. 
 
   * If you wish not to add `[>]`, `[.]`, and `[..]` directives, you can use:
 
