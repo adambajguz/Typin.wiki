@@ -8,9 +8,13 @@ Directives are used to modify the behavior of the whole applications. There are 
 
 ### Built-in directives
 
-By default Typin provides 6 directives, i.e., `[debug]`, `[preview]`, `[>]`, `[.]`, `[..]`, and `[default]`. The last 4 directives are only for interactive mode. Directives are used to change the behaviour of the whole application, e.g., imagine you have an application that logs everything to a fiel, then you can add `[no-logging]` directive to disable logging for a command or whole interactive session.
+By default Typin provides 6 directives, i.e., `[debug]`, `[preview]`, `[!]`, `[>]`, `[.]`, and `[..]`. The last 3 directives are only for interactive mode.
 
-#### [debug] aka debug mode
+> In help screen interactive mode only directives and commands are indicated using `@`.
+
+Directives are used to change the behavior of the whole application, e.g., imagine you have an application that logs everything to a file, then you can add `[no-logging]` directive to disable logging for a command or whole interactive session.
+
+#### [debug] aka run debug mode
 
 When troubleshooting issues, you may find it useful to run your app in debug mode. If your application is ran in debug mode (using the `[debug]` directive), it will wait for debugger to be attached before proceeding. This is useful for debugging apps that were ran outside of the IDE.
 
@@ -26,7 +30,7 @@ By default this directive is disallowed. To add a support of this directive, use
 builder.AddDirective<DebugDirective>();
 ```
 
-#### [preview] aka preview mode
+#### [preview] aka run preview mode
 
 When troubleshooting issues, you may find it useful to run your app in preview mode. If preview mode is specified (using the `[preview]` directive), the app will short-circuit by printing consumed command line arguments as they were parsed. This is useful when troubleshooting issues related to command routing and argument binding.
 
@@ -43,9 +47,13 @@ By default this directive is disallowed. To add a support of this directive, use
 builder.AddDirective<PreviewDirective>();
 ```
 
+#### [!] aka execute default or scoped command
+
+Normally when application runs in interactive mode, an empty line does nothing; but `[!]` will override this behavior, executing a root or scoped command. This directive will also force default command execution when input contains default command parameter values equal to command/subcommand name.
+
 #### [>] aka scope to command(s)
 
-If application rans in interactive mode, `[>]` directive followed by command(s) name(s) would scope to the command(s), allowing to ommit specified command name(s).
+If application runs in interactive mode, `[>]` directive followed by command(s) name(s) would scope to the command(s), allowing to omit specified command name(s).
 
 For example, commands:
 ```sh
@@ -68,7 +76,7 @@ are an equivalent to:
 
 #### [.] aka scope-up
 
-If application rans in interactive mode, `[.]` directive can be used to remove one command from the scope.
+If application runs in interactive mode, `[.]` directive can be used to remove one command from the scope.
 
 Example:
 ```sh
@@ -80,7 +88,7 @@ Example:
 
 #### [..] aka scope-reset
 
-If application rans in interactive mode, `[..]` directive can be used to reset current scope to default (global scope).
+If application runs in interactive mode, `[..]` directive can be used to reset current scope to default (global scope).
 
 Example:
 ```sh
@@ -89,7 +97,3 @@ Example:
     cmd1 sub> [..]
             >
 ```
-
-#### [default] aka execute default or scoped command
-
-Normally if application rans in interactive mode, an empty line does nothing; but `[default]` will override this behaviour, executing a root (empty) command or scoped command without arguments (parameters and options).

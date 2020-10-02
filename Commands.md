@@ -50,6 +50,8 @@ Options
   --version         Shows version information.
 ```
 
+ > In help screen interactive mode only directives and commands are indicated using `@`, while required options and parameters have `*`.
+
 ```sh
 > myapp.exe --version
 
