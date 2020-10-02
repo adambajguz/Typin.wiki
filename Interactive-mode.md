@@ -18,7 +18,7 @@ Method `UseInteractiveMode` automatically adds the following directives: `[!]`, 
     builder.UseInteractiveMode(useAdvancedInput: false);
 ```
 
-Since every empty command in interactive mode will do nothing more than printing a command promt in a new line, a special directive `[!]` can be used to execute default or scoped command without parameters.
+Since every empty command in interactive mode will do nothing more than printing a command promt in a new line, a special directive `[!]` can be used to execute default or scoped command.
 
 In help view, every command and directive that can be executed only in interactive mode are indicated with `@`.
 
