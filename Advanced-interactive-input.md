@@ -12,9 +12,9 @@ Entries from the history are accessed using up/down arrows in interactive mode. 
 ## Auto-completion
 To used command auto-completion simply press `Tab` or `Shift + Tab` as in normal terminal like bash or cmd.
 
-## Input handling
+## Shortcuts handling
 
-When advanced interactive input is used (`builder.UseInteractiveMode(useAdvancedInput: true);`) the default behaviour of the terminal is lost, e.g., Ctrl + Backspace won't delete a word on the left side of the cursor. To overcome this problem, Typin comes with its own shortcut/key/input handling system.
+When advanced interactive input is used `builder.UseInteractiveMode(useAdvancedInput: true);` the default behavior of the terminal is lost, e.g., Ctrl + Delete won't delete a word on the left side of the cursor. To overcome this problem, Typin comes with its own shortcut/key/input handling system.
 
 | Key/Shortcut         | Action                                              |
 |----------------------|-----------------------------------------------------|
@@ -30,10 +30,24 @@ When advanced interactive input is used (`builder.UseInteractiveMode(useAdvanced
 | `Shift` + `Tab`      | Start backward or previous command line completion. |
 | `Insert`             |               _currently not supported_ :(          |
 | `←`                  | Go backward one character.                          |
-| `→`                  | Go forward one character.                           | 
+| `→`                  | Go forward one character.                           |
 | `Ctrl` + `←`         | Move cursor to the next word on the left.           |
 | `Ctrl` + `→`         | Move cursor to the next word on the right.          |
 | `Ctrl` + `↑`         | Move backward in the history.                       |
 | `Ctrl` + `↓`         | Move forward in the history.                        |
 
 > **Acknowledgments:** [ReadLine](https://github.com/tonerdo/readline) library was an inspiration for history and auto-completion in Typin. Its source code was partially used and modified to fit into Typin.
+
+### Custom shortcuts
+
+When advanced interactive input is used it is also possible to define custom shortcuts:
+
+```c#
+builder.UseInteractiveMode(useAdvancedInput: true,
+                           userDefinedShortcuts: new HashSet<ShortcutDefinition>
+{
+    new ShortcutDefinition(ConsoleKey.A, ConsoleModifiers.Control, () => { /* Do something */ }),
+    new ShortcutDefinition(ConsoleKey.B, ConsoleModifiers.Control, () => { /* Do something */ }),
+    new ShortcutDefinition(ConsoleKey.B, () => { /* Do something */ }),
+});
+````
