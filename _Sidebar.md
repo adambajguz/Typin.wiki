@@ -11,7 +11,7 @@
   * [Interactive mode](https://github.com/adambajguz/Typin/wiki/Interactive-mode)
   * [Directives](https://github.com/adambajguz/Typin/wiki/Directives)
       * [Defining custom directives](https://github.com/adambajguz/Typin/wiki/Defining-custom-directives)
-  * [Environment variables](https://github.com/adambajguz/Typin/wiki/Environment-variables)
+  * [Option fallback](https://github.com/adambajguz/Typin/wiki/Option-fallback)
 
  **Advanced features**
 
