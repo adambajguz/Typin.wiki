@@ -14,6 +14,9 @@ See: [Typin concepts and basic app](https://github.com/adambajguz/Typin/wiki/Get
 
 ![quick start animated](https://i.imgur.com/uouNh2u.gif)
 
+### Versioning
+**Typin** follows [Semantic Versioning 2.0.0](https://semver.org/)
+
 ### Contribute
 There's still a good deal of work to be done to make Typin great. If you want to help, please comment on or open an issue, or contribute.
 
