@@ -1,8 +1,12 @@
 **Typin** supports an argument syntax which is based on the POSIX standard. To be fair, nobody really knows what the standard is about and very few tools actually follow it to the letter, so for the purpose of having dashes and spaces, Typin is using the "standard command line syntax".
 
+ > Since options cannot have their name or short name starting with a digit, negative number values are also supported.
+
 More specifically, the following examples are all valid:
 
 - `myapp --foo bar` sets option `"foo"` to value `"bar"`
+- `myapp --foo -2` sets option `"foo"` to value `-2`
+- `myapp -o 2.4` sets option `'o'` to value `2.4`
 - `myapp -f bar` sets option `'f'` to value `"bar"`
 - `myapp --switch` sets option `"switch"` without value
 - `myapp -s` sets option `'s'` without value
