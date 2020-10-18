@@ -20,7 +20,7 @@ There's still a good deal of work to be done to make Typin great. If you want to
 ## CliFx
 Since **Typin** has its roots in [CliFx](https://github.com/Tyrrrz/CliFx) you may also be interested in this simpler CLI Framework.
 
-#### Differences between Typin and Clifx:
+**Differences between Typin and Clifx:**
 
 - [Interactive mode](https://github.com/adambajguz/Typin/wiki/Interactive-mode) with auto-completion, parameter escaping with `"`, and support for user-defined shortcuts,
 - [Middleware pipeline](https://github.com/adambajguz/Typin/wiki/Middleware-pipeline),
