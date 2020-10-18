@@ -10,8 +10,7 @@ Install the package via [NuGet](https://nuget.org/packages/Typin): `dotnet add p
 
 ## What next?
 
-See: [Typin concepts and basic app](https://github.com/adambajguz/Typin/wiki/Getting-started), advanced features, and [Roadmap](https://github.com/adambajguz/Typin/wiki/Roadmap)
-
+See: [Typin concepts and basic app](https://github.com/adambajguz/Typin/wiki/Getting-started) and advanced features
 ### Versioning
 **Typin** follows [Semantic Versioning 2.0.0](https://semver.org/)
 
