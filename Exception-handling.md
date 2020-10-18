@@ -1,6 +1,6 @@
 ### Exception handling
 
-By default all exceptions are handled using `DefaultExceptionHandler` class instance. Howeever, it is possible to customize the behavior with a custom implementation of `ICliExceptionHandler`.
+By default all exceptions are handled using `DefaultExceptionHandler` class instance. However, it is possible to customize the behavior with a custom implementation of `ICliExceptionHandler`.
 
 ``` c#
     public class CustomExceptionHandler : ICliExceptionHandler
