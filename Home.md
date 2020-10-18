@@ -19,3 +19,18 @@ There's still a good deal of work to be done to make Typin great. If you want to
 
 ### CliFx
 Since **Typin** has its roots in [CliFx](https://github.com/Tyrrrz/CliFx) you may also be interested in this simpler CLI Framework.
+
+#### Differences between Typin and Clifx:
+
+- [Interactive mode](https://github.com/adambajguz/Typin/wiki/Interactive-mode) with auto-completion, parameter escaping with `"`, and support for user-defined shortcuts,
+- [Middleware pipeline](https://github.com/adambajguz/Typin/wiki/Middleware-pipeline),
+- [Custom directives](https://github.com/adambajguz/Typin/wiki/Defining-custom-directives),
+- [Build-in DI support](https://github.com/adambajguz/Typin/wiki/Dependency-injection) with `Microsoft.Extensions.DependencyInjection` that is used accross entire framework,
+- [IOptionFallbackProvider](https://github.com/adambajguz/Typin/wiki/Option-fallback) for custom fallback providers instead of only environment variable fallback,
+- Ability to modify [exception handling](https://github.com/adambajguz/Typin/wiki/Exception-handling) messages,
+- DI injectable `ICliContext` with lots of useful data,
+- Negative numbers handling,
+- Manual property in `CommandAttribute` that can be used to provide a long, extended description of a commmand
+- (more coming soon).
+
+> See [CHANGELOG.md](https://github.com/adambajguz/Typin/blob/master/CHANGELOG.md) for a complete list of changes.
