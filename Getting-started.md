@@ -8,9 +8,7 @@ It supports an argument syntax which is based on the POSIX standard. Order of ar
 
 Install the package via [NuGet](https://nuget.org/packages/Typin): `dotnet add package Typin`
 
-To turn your application into a command line interface you need to change your program's `Main` method so that it delegates execution to `CliApplication`.
-
-The code below will create and run a default `CliApplication` that will resolve commands defined in the calling assembly. Using fluent interface provided by `CliApplicationBuilder` you can also easily configure different aspects of your application.
+To turn your application into a command line interface you need to change your program's `Main` method so that it delegates execution to `CliApplication`. The code below will create and run a default `CliApplication` that will resolve commands defined in the calling assembly. Using fluent interface provided by `CliApplicationBuilder` you can also easily configure different aspects of your application.
 
 ```c#
 public static class Program
