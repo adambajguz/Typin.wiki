@@ -1,5 +1,7 @@
 **Typin** supports an argument syntax which is based on the POSIX standard. To be fair, nobody really knows what the standard is about and very few tools actually follow it to the letter, so for the purpose of having dashes and spaces, Typin is using the "standard command line syntax".
 
+In **Typin** arguments in both interactive and normal modes are splitted with `CommandLineSplitter` utility class. This ensures a consistent argument delimiting and escaping across all platforms.
+
  > Since options cannot have their name or short name starting with a digit, negative number values are also supported.
 
 More specifically, the following examples are all valid:
