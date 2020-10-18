@@ -17,7 +17,7 @@ See: [Typin concepts and basic app](https://github.com/adambajguz/Typin/wiki/Get
 ### Contribute
 There's still a good deal of work to be done to make Typin great. If you want to help, please comment on or open an issue, or contribute.
 
-### CliFx
+## CliFx
 Since **Typin** has its roots in [CliFx](https://github.com/Tyrrrz/CliFx) you may also be interested in this simpler CLI Framework.
 
 #### Differences between Typin and Clifx:
