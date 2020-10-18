@@ -12,8 +12,6 @@ Install the package via [NuGet](https://nuget.org/packages/Typin): `dotnet add p
 
 See: [Typin concepts and basic app](https://github.com/adambajguz/Typin/wiki/Getting-started), advanced features, and [Roadmap](https://github.com/adambajguz/Typin/wiki/Roadmap)
 
-![quick start animated](https://i.imgur.com/uouNh2u.gif)
-
 ### Versioning
 **Typin** follows [Semantic Versioning 2.0.0](https://semver.org/)
 
