@@ -74,4 +74,4 @@ Commands
 You can run `myapp.exe cmd1 [command] --help` to show help on a specific command.
 ```
 
-In every command it is possible to define a description and a manual with `[Command]` attribute. `[Command]` attribute provides also an easy way for excluding a command from execution in normal mode through `InteractiveModeOnly` property.
+In every command it is possible to define a description and a manual with `[Command]` attribute. `[Command]` attribute provides also an easy way for excluding a command from execution in direct mode through `InteractiveModeOnly` property.
