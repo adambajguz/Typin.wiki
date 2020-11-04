@@ -31,8 +31,8 @@ public async Task ConcatCommand_Test()
 {
     // Arrange
     // a) Manual streams creation
-    await using var stdOut = new MemoryStream();
-    var console = new VirtualConsole(output: stdOut);
+    //await using var stdOut = new MemoryStream();
+    //var console = new VirtualConsole(output: stdOut);
 
     // b) Using CreateBuffered
     var (console, stdOut, _) = VirtualConsole.CreateBuffered();
