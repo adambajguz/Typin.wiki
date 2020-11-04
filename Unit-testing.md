@@ -25,62 +25,6 @@ public class ConcatCommand : ICommand
 }
 ```
 
-By substituting `IConsole` you can write your test cases like this:
-
-```c#
-[Test]
-public async Task ConcatCommand_Test()
-{
-    // Arrange
-    await using var stdOut = new MemoryStream();
-    var console = new VirtualConsole(output: stdOut);
-
-    var command = new ConcatCommand
-    {
-        Left = "foo",
-        Right = "bar"
-    };
-
-    // Act
-    await command.ExecuteAsync(console);
-    var stdOutData = console.Output.Encoding.GetString(stdOut.ToArray());
-
-    // Assert
-    Assert.That(stdOutData, Is.EqualTo("foo bar"));
-}
-```
-
-By substituting `IConsole` you can write your test cases like so:
-
-```c#
-// Integration test at the command level
-[Test]
-public async Task ConcatCommand_executes_successfully()
-{
-    // Arrange
-    // a) Manual streams creation
-    //await using var stdOut = new MemoryStream();
-    //var console = new VirtualConsole(output: stdOut);
-
-    // b) Using CreateBuffered
-    var (console, stdOut, _) = VirtualConsole.CreateBuffered();
-
-    var command = new ConcatCommand
-    {
-        Left = "foo",
-        Right = "bar"
-    };
-
-    // Act
-    await command.ExecuteAsync(console);
-
-    // Assert
-    Assert.That(stdOut.GetString(), Is.EqualTo("foo bar"));
-}
-```
-
-And if you want, you can also test the whole application in a similar fashion:
-
 ```c#
 [Test]
 public async Task ConcatCommand_Test()
@@ -94,7 +38,7 @@ public async Task ConcatCommand_Test()
     var (console, stdOut, _) = VirtualConsole.CreateBuffered();
 
     var app = new CliApplicationBuilder()
-        .AddCommand(typeof(ConcatCommand))
+        .AddCommand<ConcatCommand>()
         .UseConsole(console)
         .Build();
 
