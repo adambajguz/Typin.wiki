@@ -23,6 +23,8 @@ Additional labels for pre-release and build metadata are available as extensions
 ### Contribute
 There's still a good deal of work to be done to make Typin great. If you want to help, please comment on or open an issue, or contribute.
 
+ > Recent code for `*-dev-*` releases can be found on `develop` branch.
+
 ## CliFx
 Since **Typin** has its roots in [CliFx](https://github.com/Tyrrrz/CliFx) you may also be interested in this simpler CLI Framework.
 
