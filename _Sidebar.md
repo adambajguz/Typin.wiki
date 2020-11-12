@@ -2,8 +2,6 @@
 
  [**Typin 3.0**](https://github.com/adambajguz/Typin/wiki/Typin-3.0)
 
-***
-
  **Getting started**
 
   * [Typin concepts and basic app](https://github.com/adambajguz/Typin/wiki/Getting-started)
