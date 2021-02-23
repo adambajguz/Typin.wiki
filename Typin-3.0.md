@@ -33,7 +33,7 @@ Typin 2.x is good and stable, but it is not perfect. Typin 3.x introduces a very
 - Added `CliApplication.RunAsync` with string command line and replaced `IReadOnlyList<string>` with `IEnumerable<string>`.
 - Advanced interactive input is disabled when input is redirected.
 - Added `IRootSchemaAccessor` and `IEnvironmentVariablesAccessor` singleton services;
-- Added `ExceptionFormatter` util and used it as a default exception printer in `DefaultExceptionHandler`.
+- Added `ExceptionFormatter` utility and used it as a default exception printer in `DefaultExceptionHandler`.
 - `TableUtils` refactory and fix for proper handling of empty collection.
 - `[!]` directive is now required only to execute command without parameters and options.
 - Added startup message color personalization, and replaced string formating based on macros with `Func<ApplicationMetadata, string>` and `Action<ApplicationMetadata, IConsole>`.
