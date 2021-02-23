@@ -39,6 +39,13 @@ Since **Typin** has its roots in [CliFx](https://github.com/Tyrrrz/CliFx) you ma
 - DI injectable `ICliContext` with lots of useful data,
 - Negative numbers handling,
 - Manual property in `CommandAttribute` that can be used to provide a long, extended description of a commmand
+- Custom help writer.
+- Custom modes support and application lifetime.
+- Startup message color personalization through a callback method.
+- Console IO wrapper classes (`StandardStreamReader` and `StandardStreamWriter`) and IO interfaces.
+- Logging with `Microsoft.Extensions.Logging`.
+- Optional option names by providing a kebab case name.
+- Better char parsing: support for the following escape sequences: '\0', '\a', '\b', '\f', '\n', '\r', '\t', '\v', '\\\\', and Unicode escape e.g. \\u006A).
 - (more coming soon).
 
 > See [CHANGELOG.md](https://github.com/adambajguz/Typin/blob/master/CHANGELOG.md) for a complete list of changes.
