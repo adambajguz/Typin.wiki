@@ -31,3 +31,7 @@
   * [ProgressTicker](https://github.com/adambajguz/Typin/wiki/Utilities-ProgressTicker)
   * [TableUtils](https://github.com/adambajguz/Typin/wiki/Utilities-TableUtils)
   * [TextUtils](https://github.com/adambajguz/Typin/wiki/Utilities-TextUtils)
+
+ **Misc**
+
+  * [FluentValidation support](https://github.com/adambajguz/Typin/wiki/FluentValidation-support)
