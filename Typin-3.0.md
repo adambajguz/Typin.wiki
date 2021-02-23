@@ -6,7 +6,7 @@ Typin 2.x is good and stable, but it is not perfect. Typin 3.x introduces a very
 
 **List of changes:**
 
-- Added `Typin.Core` library.
+- Added `Typin.Core` library - [NuGet](https://www.nuget.org/packages/Typin.Core).
 - Core middleware execution order has changed: `ResolveCommandSchemaAndInstance` -> `InitializeDirectives` -> `ExecuteDirectivesSubpipeline` -> [Directives subpipeline] -> `HandleSpecialOptions` -> `BindInput` -> [User middlewares] -> `ExecuteCommand`).
 - Renamed `normal mode` to `direct mode`, and added support for custom modes.
 - It is now possible to register multiple exception handleres to handle different exceptions in app.
