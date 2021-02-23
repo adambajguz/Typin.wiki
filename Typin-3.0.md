@@ -1,5 +1,10 @@
 Typin 2.x is good and stable, but it is not perfect. Typin 3.x introduces a very different but more consistent and flexible API.
 
+
+***
+
+
+**List of changes:**
 - Added `Typin.Core` library.
 - Core middleware execution order has changed: `ResolveCommandSchemaAndInstance` -> `InitializeDirectives` -> `ExecuteDirectivesSubpipeline` -> [Directives subpipeline] -> `HandleSpecialOptions` -> `BindInput` -> [User middlewares] -> `ExecuteCommand`).
 - Renamed `normal mode` to `direct mode`.
