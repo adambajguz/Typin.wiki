@@ -5,11 +5,12 @@ Typin 2.x is good and stable, but it is not perfect. Typin 3.x introduces a very
 
 
 **List of changes:**
+
 - Added `Typin.Core` library.
 - Core middleware execution order has changed: `ResolveCommandSchemaAndInstance` -> `InitializeDirectives` -> `ExecuteDirectivesSubpipeline` -> [Directives subpipeline] -> `HandleSpecialOptions` -> `BindInput` -> [User middlewares] -> `ExecuteCommand`).
-- Renamed `normal mode` to `direct mode`.
+- Renamed `normal mode` to `direct mode`, and added support for custom modes.
 - It is now possible to register multiple exception handleres to handle different exceptions in app.
-- Major API and command execution changes: a) added `ICliApplicationLifetime`, `ICliMode`, and more; b) removed `InteractiveCliApplication`.
+- Major API and command execution changes: a) added `ICliApplicationLifetime`, `ICliMode`, `ICliCommandExecutor`, `ICliApplicationLifetime`, `DirectMode`, `InteractiveMode`, `IPipelinedDirective`, and more; b) removed `InteractiveCliApplication`.
 - Removed `HandleInteractiveDirective` and `HandleInteractiveCommands` middlewares.
 - Replaced `IsInteractiveModeOnly` with `SupportedModes` and `ExcludedModes`.
 - Added support for options with no name by automatic conversion of property names.
