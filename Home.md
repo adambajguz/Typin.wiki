@@ -37,7 +37,7 @@ Since **Typin** has its roots in [CliFx](https://github.com/Tyrrrz/CliFx) you ma
 - [IOptionFallbackProvider](https://github.com/adambajguz/Typin/wiki/Option-fallback) for custom fallback providers instead of only environment variable fallback,
 - Ability to modify [exception handling](https://github.com/adambajguz/Typin/wiki/Exception-handling) messages,
 - DI injectable `ICliContext` with lots of useful data,
-- Negative numbers handling,
+- Introduced negative numbers handling,
 - Manual property in `CommandAttribute` that can be used to provide a long, extended description of a commmand
 - Custom help writer.
 - Custom modes support and application lifetime.
