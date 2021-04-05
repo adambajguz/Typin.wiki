@@ -10,7 +10,7 @@ Typin 4.0 will focus on optimizations, further API improvements, and usage of so
  * Optimizations and usage of source code generators
  * GenericHost/TypinHost
  * Command areas
- * Cancellation token for each new scope
+ * Cancellation token improvements (per scope, not in IConsole, injected to ExecuteAsync)
 
 ## 🔨 Typin 3.1.x
 
