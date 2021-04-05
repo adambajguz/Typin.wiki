@@ -2,21 +2,27 @@
 > ✔️ - current and supported
 > ❌ - not supported, no updates will be provided
 
-## 🔨 Typin 3.1.x or 4.0.x
+## 🔨 4.0.x
 
 Typin 4.0 will focus on optimizations, further API improvements, and usage of source code generators.
 
 **Goals:**
- * Dynamic commands
  * Optimizations and usage of source code generators
  * GenericHost/TypinHost
+
+## 🔨 Typin 3.1.x
+
+Typin 3.1 will focus on optimizations, further API improvements, and usage of source code generators.
+
+**Goals:**
+ * Dynamic commands
  * Custom type resolvers
 
 ***
 
 ## ✔️ Typin 3.0.x _"Clean This Mess"_ **(CURRENT STABLE RELEASE)**
 
-Typin 2.x is good and stable, but it is not perfect. Typin 3.x.x will introduce a very different but more consistent and flexible API.
+Typin 2.x.x is good and stable, but it is not perfect. Typin 3.x.x will introduce a very different but more consistent and flexible API.
 
 **Goals:**
  * Typin.Core library
