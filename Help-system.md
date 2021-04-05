@@ -1,4 +1,5 @@
 Out of the box, Typin provides a built-in help and version options (`--help` and `--version`).
+
 You can type `--help` or `<command name> --help` to get either full help/default command help or help for a specific command. Also shorter `-h` and `<command name> -h` alias is also available.
 
 ### Custom help writer
