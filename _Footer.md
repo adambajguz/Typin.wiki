@@ -1,7 +1,7 @@
 
 ***
 
-__Wiki will be updated to Typin 3.0 soon...__
+__Wiki is being updated to Typin 3.0...__
 
 
 ***
