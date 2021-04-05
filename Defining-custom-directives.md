@@ -36,3 +36,5 @@ public sealed class DebugDirective : IPipelinedDirective
 To facilitate both asynchronous and synchronous execution, `OnInitializedAsync` and `HandleAsync` methods return a `ValueTask`. In synchronous implementation, we can just put `return default` at the end, while in an asynchronous we can use the `async`/`await` keywords instead.
 
 Similarly to commands, in every directive it is possible to define a description and a manual with `[Directive]` attribute. `[Directive]` attribute provides also an easy way for excluding a command from execution in normal mode through `InteractiveModeOnly` property.
+
+### Difference between `IDirective` and `IPipelinedDirective`
