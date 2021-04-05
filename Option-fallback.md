@@ -1,6 +1,6 @@
-An option can be configured to use the value of an variable from `IOptionFallbackProvider` as a fallback. If the value for such an option is not directly specified in the arguments, it will be extracted using `IOptionFallbackProvider` instead.
+An option can be configured to use the value of a variable from `IOptionFallbackProvider` as a fallback. If the value for such an option is not directly specified in the arguments, it will be extracted using `IOptionFallbackProvider` instead.
 
-By default `EnvironmentVariableFallbackProvider` is used as a option fallback values provider, however `EmptyFallbackProvider` can be used to disable fallback or a custom implementation of `IOptionFallbackProvider` interface with user-defined lifetime can be used:
+By default `EnvironmentVariableFallbackProvider` is used as a option fallback values provider. It internally uses `IEnvironmentVariablesAccessor`  to access environment variables' values ([read more](https://github.com/adambajguz/Typin/wiki/Environment-variables)). However `EmptyFallbackProvider` can be used to disable fallback or a custom implementation of `IOptionFallbackProvider` interface with user-defined lifetime can be used:
 
 
 ``` c#
