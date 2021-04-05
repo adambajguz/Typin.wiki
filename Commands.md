@@ -35,7 +35,9 @@ Hello world!
 
 ### Options and parameters
 
-Commands may have parameters and options through `[CommandParameter]` and `[CommandOption]` - read more in [Binding arguments](https://github.com/adambajguz/Typin/wiki/Binding-arguments).
+Commands may have parameters and options through `[CommandParameter]` and `[CommandOption]`.
+
+_Read more about parameters and options in [Binding arguments](https://github.com/adambajguz/Typin/wiki/Binding-arguments)._
 
 #### Help and version options
 
@@ -55,6 +57,8 @@ Options
 ```
 
  > In help screen commands and directives marked with @ cannot be executed in every mode in the app, while required options and parameters have `*`.
+ > 
+ > _Read more about help in [Help system](https://github.com/adambajguz/Typin/wiki/Help-system)._
 
 ```sh
 > myapp.exe --version
