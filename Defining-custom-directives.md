@@ -1,11 +1,6 @@
 To define a custom directive, just create a new class that implements the `IDirective` or `IPipelinedDirective` interface and annotate it with `[Directive]` attribute:
 
 ```c#
-/// <summary>
-/// When application runs in debug mode (using the [debug] directive), it will wait for debugger to be attached before proceeding.
-/// This is useful for debugging apps that were ran outside of the IDE.
-/// </summary>
-[ExcludeFromCodeCoverage]
 [Directive(BuiltInDirectives.Debug, Description = "Starts a debugging mode. Application will wait for debugger to be attached before proceeding.")]
 public sealed class DebugDirective : IPipelinedDirective
 {
@@ -32,10 +27,6 @@ public sealed class DebugDirective : IPipelinedDirective
 
         while (!Debugger.IsAttached)
             await Task.Delay(100, cancellationToken);
-
-        //Replace with an event
-        //console.WithForegroundColor(ConsoleColor.Green, () =>
-        //    console.Output.WriteLine($"Debugger attached to PID {processId}."));
 
         await next();
     }
