@@ -82,7 +82,7 @@ Missing value for parameter <value>.
 
 | Property            | Parameters                                         | Options  | 
 | -------------------:| -------------------------------------------------- | -------- |
-| **Order**           | Parameters are identified by their relative order. | Options are identified by two dashes followed by their name, or a single dash followed by their short name (single character). |
+| **Order**           | Parameters are identified by their relative order. | Options are identified by two dashes followed by their name, or a single dash followed by their short name (single character). All options in command must have different names (comparison is case-sensitive). If this isn't specified, kebab-cased property name is used instead. |
 | **Required**        | Always - can't be optional.                        | Yes/No - options are usually optional (as evident by the name), but can be configured to be required as well. |
 | **Name**            | Only used in help.                                 | Used to identify options while binding arguments. Must be longer than a single character (case-sensitive). |
 | **Short name**      | Not supported.                                     | Option short name (single character) can be optionally defined (case-sensitive).
