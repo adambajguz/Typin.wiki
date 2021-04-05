@@ -1,6 +1,8 @@
 Since Typin 3.0 an ability to define custom CLI modes was added. The changes included new services and interfaces:
 - `ICliCommandExecutor` - CLI command executor. Calling `ICliCommandExecutor.ExecuteCommandAsync` creates a new DI scope and executes a command-line. A scope is defined as a lifetime of a command execution pipeline that includes directives handling.
 - `ICliMode` - CLI mode definition abstraction with a single method - `ExecuteAsync` that passes command-line arguments from `RunAsync` and a command executor instance.
-- `ICliApplicationLifetime` - provides methods to switch and get current CLI mode.
+- `ICliApplicationLifetime` - provides methods to switch and get current CLI mode. It also provides a `RequestStop` method that can be used to safely shutdown the app.
 
-> A mode in which the application has started can be obtainedwith `ApplicationConfiguration.StartupMode`.
+> A mode in which the application has started can be obtained with `ApplicationConfiguration.StartupMode`.
+
+> CLI modes are always switched after executing a command, and they can abort stop requests.
