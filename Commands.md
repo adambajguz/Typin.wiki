@@ -54,7 +54,7 @@ Options
   --version         Shows version information.
 ```
 
- > In help screen interactive mode only directives and commands are indicated using `@`, while required options and parameters have `*`.
+ > In help screen commands and directives marked with @ cannot be executed in every mode in the app, while required options and parameters have `*`.
 
 ```sh
 > myapp.exe --version
