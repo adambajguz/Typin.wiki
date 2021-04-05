@@ -38,16 +38,4 @@ When advanced interactive input is used `builder.UseInteractiveMode(useAdvancedI
 
 > **Acknowledgments:** [ReadLine](https://github.com/tonerdo/readline) library was an inspiration for history and auto-completion in Typin. Its source code was partially used and modified to fit into Typin.
 
-### Custom shortcuts
-
-When advanced interactive input is used it is also possible to define custom shortcuts:
-
-```c#
-builder.UseInteractiveMode(useAdvancedInput: true,
-                           userDefinedShortcuts: new HashSet<ShortcutDefinition>
-{
-    new ShortcutDefinition(ConsoleKey.A, ConsoleModifiers.Control, () => { /* Do something */ }),
-    new ShortcutDefinition(ConsoleKey.B, ConsoleModifiers.Control, () => { /* Do something */ }),
-    new ShortcutDefinition(ConsoleKey.B, () => { /* Do something */ }),
-});
 ````
