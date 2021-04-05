@@ -6,3 +6,5 @@ Since Typin 3.0 an ability to define custom CLI modes was added. The changes inc
 > A mode in which the application has started can be obtained with `ApplicationConfiguration.StartupMode`.
 
 > CLI modes are always switched after executing a command, and they can abort stop requests.
+
+> `CliApplicationBuilder` provides a `RegisterMode` method but it should not be used directly when configuring the app, instead call UseXMode method, e.g. UseDirectMode().
