@@ -19,6 +19,8 @@ Typin 3.1 will focus on optimizations, further API improvements, and usage of so
  * Dynamic commands
  * Custom type resolvers
  * Interactive mode tests and testing approach for apps
+ * Batch mode
+ * Typin.Interactive NuGet package
 
 ***
 
