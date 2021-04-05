@@ -20,7 +20,7 @@ Typin 2.x is good and stable, but it is not perfect. Typin 3.x.x will introduce 
 
 ***
 
-## ❌ Typin 2.1.x
+## ❌ Typin 2.1.x _"Don't Negate"_
 
 **Goals:**
  * negative numbers support,
