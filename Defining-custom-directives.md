@@ -37,4 +37,6 @@ To facilitate both asynchronous and synchronous execution, `OnInitializedAsync` 
 
 Similarly to commands, in every directive it is possible to define a description and a manual with `[Directive]` attribute. `[Directive]` attribute provides also an easy way for excluding a command from execution in normal mode through `InteractiveModeOnly` property.
 
-### Difference between `IDirective` and `IPipelinedDirective`
+### Difference between IDirective and IPipelinedDirective
+
+`IDirective` is a base interface for all directives, including `IPipelinedDirective`, and it contains a single method `ValueTask OnInitializedAsync(CancellationToken cancellationToken)` that can be used to initialize some data in the directive. Thus, directives implementing `IDirective` interface can be treated as simple directives that only purpose is to provide some extra data that can be accessed by every command in the application using `ICliContext` DI-injectable service.
