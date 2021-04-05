@@ -43,6 +43,8 @@ _Read more about parameters and options in [Binding arguments](https://github.co
 
 Out of the box, your application now also supports the built-in help and version options:
 
+For each command, you can specify a description and manual. A manual is simply a longer, usually multiline, text that is display at the end of help. 
+
 ```sh
 > myapp.exe --help
 
