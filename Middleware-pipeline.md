@@ -19,11 +19,9 @@
  Typin.Internal.Pipeline.ExecuteDirectivesSubpipeline         | Typin, Version=3.0.2.0, Culture=neutral, PublicKeyToken=null
  Typin.Internal.Pipeline.HandleSpecialOptions                 | Typin, Version=3.0.2.0, Culture=neutral, PublicKeyToken=null
  Typin.Internal.Pipeline.BindInput                            | Typin, Version=3.0.2.0, Culture=neutral, PublicKeyToken=null
- InteractiveModeExample.Middlewares.ExecutionTimingMiddleware | InteractiveModeExample, Version=3.0.2.0, Culture=neutral, PublicKeyToken=null
  Typin.Internal.Pipeline.ExecuteCommand                       | Typin, Version=3.0.2.0, Culture=neutral, PublicKeyToken=null
  <PipelineTermination>                                        |
  Typin.Internal.Pipeline.ExecuteCommand                       | Typin, Version=3.0.2.0, Culture=neutral, PublicKeyToken=null
- InteractiveModeExample.Middlewares.ExecutionTimingMiddleware | InteractiveModeExample, Version=3.0.2.0, Culture=neutral, PublicKeyToken=null
  Typin.Internal.Pipeline.BindInput                            | Typin, Version=3.0.2.0, Culture=neutral, PublicKeyToken=null
  Typin.Internal.Pipeline.HandleSpecialOptions                 | Typin, Version=3.0.2.0, Culture=neutral, PublicKeyToken=null
  Typin.Internal.Pipeline.ExecuteDirectivesSubpipeline         | Typin, Version=3.0.2.0, Culture=neutral, PublicKeyToken=null
