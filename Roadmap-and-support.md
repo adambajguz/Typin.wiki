@@ -14,7 +14,7 @@ Typin 4.0 will focus on optimizations, further API improvements, and usage of so
 
 ## 🔨 Typin 3.1.x
 
-Typin 3.1 will focus on optimizations, further API improvements, and usage of source code generators.
+Typin 3.1 will improve existing code and provide new functionality in a backwards compatible manner.
 
 **Goals:**
  * Dynamic commands
