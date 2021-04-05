@@ -34,6 +34,9 @@
 
  **Utilities**
 
+  * [CommandLineSplitter](https://github.com/adambajguz/Typin/wiki/Utilities-CommandLineSplitter)
+  * [ExceptionFormatter](https://github.com/adambajguz/Typin/wiki/Utilities-ExceptionFormatter)
+  * [MemoryStreamWriter](https://github.com/adambajguz/Typin/wiki/Utilities-MemoryStreamWriter)
   * [ProgressTicker](https://github.com/adambajguz/Typin/wiki/Utilities-ProgressTicker)
   * [TableUtils](https://github.com/adambajguz/Typin/wiki/Utilities-TableUtils)
   * [TextUtils](https://github.com/adambajguz/Typin/wiki/Utilities-TextUtils)
