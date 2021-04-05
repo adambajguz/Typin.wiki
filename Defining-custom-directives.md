@@ -1,24 +1,81 @@
 To define a custom directive, just create a new class that implements the `IDirective` or `IPipelinedDirective` interface and annotate it with `[Directive]` attribute:
 
 ```c#
-[Directive("example", Description = "Example directive", InteractiveModeOnly = true)]
-public class ScopeDirective : IDirective
+/// <summary>
+/// When application runs in debug mode (using the [debug] directive), it will wait for debugger to be attached before proceeding.
+/// This is useful for debugging apps that were ran outside of the IDE.
+/// </summary>
+[ExcludeFromCodeCoverage]
+[Directive(BuiltInDirectives.Debug, Description = "Starts a debugging mode. Application will wait for debugger to be attached before proceeding.")]
+public sealed class DebugDirective : IPipelinedDirective
 {
-    private readonly CliContext _cliContext;
-
-    public bool ContinueExecution => false;
-
-    public ScopeDirective(ICliContext cliContext)
+    /// <inheritdoc/>
+    public ValueTask OnInitializedAsync(CancellationToken cancellationToken)
     {
-        _cliContext = (CliContext)cliContext;
+        return default;
     }
 
-    public ValueTask HandleAsync(IConsole console)
+    /// <inheritdoc/>
+    public async ValueTask HandleAsync(ICliContext context, CommandPipelineHandlerDelegate next, CancellationToken cancellationToken)
     {
-        console.Output.WriteLine("Test");
-        console.Output.WriteLine(_cliContext.IsInteractiveMode);
+#if NET5_0
+        int processId = Environment.ProcessId;
+#else
+        int processId = Process.GetCurrentProcess().Id;
+#endif
 
+        IConsole console = context.Console;
+
+        console.Output.WithForegroundColor(ConsoleColor.Green, (output) => output.WriteLine($"Attach debugger to PID {processId} to continue."));
+
+        Debugger.Launch();
+
+        while (!Debugger.IsAttached)
+            await Task.Delay(100, cancellationToken);
+
+        //Replace with an event
+        //console.WithForegroundColor(ConsoleColor.Green, () =>
+        //    console.Output.WriteLine($"Debugger attached to PID {processId}."));
+
+        await next();
+    }
+}    /// <summary>
+/// When application runs in debug mode (using the [debug] directive), it will wait for debugger to be attached before proceeding.
+/// This is useful for debugging apps that were ran outside of the IDE.
+/// </summary>
+[ExcludeFromCodeCoverage]
+[Directive(BuiltInDirectives.Debug, Description = "Starts a debugging mode. Application will wait for debugger to be attached before proceeding.")]
+public sealed class DebugDirective : IPipelinedDirective
+{
+    /// <inheritdoc/>
+    public ValueTask OnInitializedAsync(CancellationToken cancellationToken)
+    {
         return default;
+    }
+
+    /// <inheritdoc/>
+    public async ValueTask HandleAsync(ICliContext context, CommandPipelineHandlerDelegate next, CancellationToken cancellationToken)
+    {
+#if NET5_0
+        int processId = Environment.ProcessId;
+#else
+        int processId = Process.GetCurrentProcess().Id;
+#endif
+
+        IConsole console = context.Console;
+
+        console.Output.WithForegroundColor(ConsoleColor.Green, (output) => output.WriteLine($"Attach debugger to PID {processId} to continue."));
+
+        Debugger.Launch();
+
+        while (!Debugger.IsAttached)
+            await Task.Delay(100, cancellationToken);
+
+        //Replace with an event
+        //console.WithForegroundColor(ConsoleColor.Green, () =>
+        //    console.Output.WriteLine($"Debugger attached to PID {processId}."));
+
+        await next();
     }
 }
 ```
