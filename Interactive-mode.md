@@ -3,6 +3,6 @@ An interactive mode is a special mode of application, which allows passing multi
 ``` c#
     builder.UseInteractiveMode();
 ```
-By default above method adds [interactive], [default], [>], [.], and [..], as well as `interactive` command and advanced command input, but this can be configured with optional parameters available in this method.
+By default above method adds [interactive], [default], [>], [.], and [..], as well as `interactive` command and advanced command input, but this can be configured with optional parameters available in this method. Some other settings of interactive mode, e.g. prompt foregroud, can also be configured.
 
 Since every empty command in interactive mode will do nothing more than printing a command prompt in a new line, a special directive `[!]` can be used to execute the default or scoped command.
