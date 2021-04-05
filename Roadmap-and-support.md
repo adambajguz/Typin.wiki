@@ -4,7 +4,7 @@ Typin 4.0 will focus on optimizations, further API improvements, and usage of so
 
 ***
 
-## Typin 3.0.x (current stable release)
+## Typin 3.0.x (CURRENT STABLE RELEASE)
 
 Typin 2.x is good and stable, but it is not perfect. Typin 3.x.x will introduce a very different but more consistent and flexible API.
 
@@ -20,7 +20,7 @@ Typin 2.x is good and stable, but it is not perfect. Typin 3.x.x will introduce 
  * negative numbers support,
  * support for strings with spaces by surrounding with `"` in interactive mode (to escape " type "").
 
-## Typin 2.0
+## Typin 2.0 _"Love for extensibility"_
 
 **Goals:**
  * further dependency injection improvements, 
