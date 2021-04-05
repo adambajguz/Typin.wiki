@@ -14,13 +14,13 @@ Typin 2.x is good and stable, but it is not perfect. Typin 3.x.x will introduce 
  * console IO redesign with targeted streams,
  * middleware pipeline and directives redesign, including pipelined directives.
 
-## Typin 2.1.x
+## ❌ Typin 2.1.x
 
 **Goals:**
  * negative numbers support,
  * support for strings with spaces by surrounding with `"` in interactive mode (to escape " type "").
 
-## Typin 2.0 _"Love for extensibility"_
+## ❌ Typin 2.0 _"Love for extensibility"_
 
 **Goals:**
  * further dependency injection improvements, 
@@ -29,7 +29,7 @@ Typin 2.x is good and stable, but it is not perfect. Typin 3.x.x will introduce 
  * autocompletion and history in interactive mode,
  * service to access execution scope.
 
-## Typin 1.0 _"The New Beginning"_
+## ❌ Typin 1.0 _"The New Beginning"_
 
 First official **Typin** release.
 
