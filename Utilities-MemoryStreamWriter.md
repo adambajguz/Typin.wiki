@@ -1,0 +1,1 @@
+`MemoryStreamWriter` is a simple wrapper over a `MemoryStream` for `VirtualConsole`.
