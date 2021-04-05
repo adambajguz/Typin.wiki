@@ -8,11 +8,12 @@
 
   * [Typin concepts and basic app](https://github.com/adambajguz/Typin/wiki/Getting-started)
   * [Commands](https://github.com/adambajguz/Typin/wiki/Commands)
-      * [Binding arguments](https://github.com/adambajguz/Typin/wiki/Binding-arguments)
-           * [Option fallback](https://github.com/adambajguz/Typin/wiki/Option-fallback)
-      * [Argument syntax](https://github.com/adambajguz/Typin/wiki/Argument-syntax)
-      * [Value conversion](https://github.com/adambajguz/Typin/wiki/Value-conversion)
+      * Arguments
+           * [Syntax](https://github.com/adambajguz/Typin/wiki/Argument-syntax)
+           * [Binding](https://github.com/adambajguz/Typin/wiki/Binding-arguments)
+           * [Value conversion](https://github.com/adambajguz/Typin/wiki/Value-conversion)
       * [Multiple commands](https://github.com/adambajguz/Typin/wiki/Multiple-commands)
+      * [Option fallback](https://github.com/adambajguz/Typin/wiki/Option-fallback)
   * [Directives](https://github.com/adambajguz/Typin/wiki/Directives)
       * [Defining custom directives](https://github.com/adambajguz/Typin/wiki/Defining-custom-directives)
   * [Help system](https://github.com/adambajguz/Typin/wiki/Help-system)
