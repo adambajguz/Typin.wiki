@@ -4,11 +4,11 @@ As described in [Argument syntax](https://github.com/adambajguz/Typin/wiki/Argum
 {directives} {command name} {parameters} {options}
 ```
 
-Directives are used to modify the behavior of the whole applications. There are few build-in directives, but it's  also possible to define custom.
+Directives are used to modify the behavior of the whole application. There are few built-in directives, but it's also possible to define custom.
 
 ### Built-in directives
 
-By default Typin provides 6 directives, i.e., `[debug]`, `[preview]`, `[!]`, `[>]`, `[.]`, and `[..]`. The last 3 directives are only for interactive mode.
+By default Typin provides 7 directives, i.e., `[debug]`, `[preview]`, `[interactive]`, `[!]`, `[>]`, `[.]`, and `[..]`. The last 4 directives are only for interactive mode.
 
 > In help screen interactive mode only directives and commands are indicated using `@`.
 
@@ -24,7 +24,7 @@ When troubleshooting issues, you may find it useful to run your app in debug mod
 Attach debugger to PID 3148 to continue.
 ```
 
-By default this directive is disallowed. To add a support of this directive, use `AddDirective` method in the `CliApplicationBuilder`:
+By default, this directive is disallowed. To add a support of this directive, use `AddDirective` method in the `CliApplicationBuilder`:
 
 ``` c#
 builder.AddDirective<DebugDirective>();
@@ -32,7 +32,7 @@ builder.AddDirective<DebugDirective>();
 
 #### [preview] aka run preview mode
 
-When troubleshooting issues, you may find it useful to run your app in preview mode. If preview mode is specified (using the `[preview]` directive), the app will short-circuit by printing consumed command line arguments as they were parsed. This is useful when troubleshooting issues related to command routing and argument binding.
+When troubleshooting issues, you may find it useful to run your app in preview mode. If preview mode is specified (using the `[preview]` directive), the app will short-circuit by printing consumed command-line arguments as they were parsed. This is useful when troubleshooting issues related to command routing and argument binding.
 
 ```sh
 > myapp.exe [preview] cmd arg1 arg2 -o foo --option bar1 bar2
@@ -46,6 +46,12 @@ By default this directive is disallowed. To add a support of this directive, use
 ``` c#
 builder.AddDirective<PreviewDirective>();
 ```
+
+#### [interactive] aka execute command and start interactive 
+
+This directive executs a command, then starts an interactive mode. It is available only when interactive mode was added to application with `CliApplicationBuilder.RegisterMode`.
+
+If application runs in interactive mode (using the interactive command or [interactive] directive), it is possible to execute multiple commands in one processes. The application will run in a loop, constantly asking user for command input. This is useful for situations when it is necessary to execute multiple commands (since you don't have to constantly type dotnet ...). Furthermore, application context can be shared, which is useful when you have a db connection or startup takes very long. 
 
 #### [!] aka execute default or scoped command
 
