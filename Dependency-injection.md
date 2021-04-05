@@ -1,18 +1,10 @@
 Typin uses [`Microsoft.Extensions.DependencyInjection`](https://nuget.org/packages/Microsoft.Extensions.DependencyInjection) (aka the built-in dependency container in ASP.NET Core) to initialize commands and directives, and to support services injection.
 
-By default the following services are registered:
-
-| Type                     | Lifetime  | Description                                                                     |
-|--------------------------|-----------|---------------------------------------------------------------------------------|
-| ApplicationMetadata      | Singleton | Metadata associated with the application.                                       |
-| ApplicationConfiguration | Singleton | Configuration of the application.                                               |
-| ICliContext              | Singleton | Command line application context.                                               |
-| IConsole                 | Singleton | Provides interaction with the console.                                          |
-| ICommandMiddleware       | Singleton | Represents an async continuation for the next task to execute in the pipeline.  |
-
-Additionally, every directive, middleware, and command is registered using its interface (`IDirective`, `ICommandMiddleware`, and `ICommand`, respectively) implementation class with a lifetime set ot `Singleton`. Thus, it is possible to get an enumeration/list of all directives or commands.
+Every directive, middleware, and command is registered using its interface (`IDirective`, `ICommandMiddleware`, and `ICommand`, respectively) implementation class with a lifetime set ot `Singleton`. Thus, it is possible to get an enumeration/list of all directives or commands.
 
 Services can be registerd using `ConfigureServices` or `UseStartup`.
+
+> You can use a command to list all services in the app: [source](https://github.com/adambajguz/Typin/blob/master/src/TypinExamples/TypinExamples.Infrastructure.TypinWeb/Commands/ServicesCommand.cs).
 
 Typin supports also `Scoped` services. A scope begins after parsing the console input, and ends with the command execution.
 
