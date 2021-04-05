@@ -25,6 +25,7 @@
  **Advanced features**
 
   * [Reporting errors](https://github.com/adambajguz/Typin/wiki/Reporting-errors)
+  * [Metadata and startup message](https://github.com/adambajguz/Typin/wiki/Metadata-and-startup-message)
   * [Exception handling](https://github.com/adambajguz/Typin/wiki/Exception-handling)
   * [Graceful cancellation](https://github.com/adambajguz/Typin/wiki/Graceful-cancellation)
   * [Dependency injection](https://github.com/adambajguz/Typin/wiki/Dependency-injection)
