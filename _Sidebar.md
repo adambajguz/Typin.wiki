@@ -1,6 +1,6 @@
  [**Home**](https://github.com/adambajguz/Typin/wiki/Home)
 
- [**Upcoming releases**](https://github.com/adambajguz/Typin/wiki/Upcoming-releases)
+ [**Roadmap**](https://github.com/adambajguz/Typin/wiki/Roadmap)
 
  **Getting started**
 
