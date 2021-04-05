@@ -10,12 +10,12 @@
   * [Commands](https://github.com/adambajguz/Typin/wiki/Commands)
       * [Binding arguments](https://github.com/adambajguz/Typin/wiki/Binding-arguments)
       * [Argument syntax](https://github.com/adambajguz/Typin/wiki/Argument-syntax)
+           * [Option fallback](https://github.com/adambajguz/Typin/wiki/Option-fallback)
       * [Value conversion](https://github.com/adambajguz/Typin/wiki/Value-conversion)
       * [Multiple commands](https://github.com/adambajguz/Typin/wiki/Multiple-commands)
-  * [Help system](https://github.com/adambajguz/Typin/wiki/Help-system)
   * [Directives](https://github.com/adambajguz/Typin/wiki/Directives)
       * [Defining custom directives](https://github.com/adambajguz/Typin/wiki/Defining-custom-directives)
-  * [Option fallback](https://github.com/adambajguz/Typin/wiki/Option-fallback)
+  * [Help system](https://github.com/adambajguz/Typin/wiki/Help-system)
 
  **Advanced features**
 
