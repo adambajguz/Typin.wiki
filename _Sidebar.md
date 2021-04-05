@@ -1,7 +1,5 @@
  [**Home**](https://github.com/adambajguz/Typin/wiki/Home)
 
- [**Typin 3.0**](https://github.com/adambajguz/Typin/wiki/Typin-3.0)
-
  [**Upcoming releases**](https://github.com/adambajguz/Typin/wiki/Upcoming-releases)
 
  **Getting started**
