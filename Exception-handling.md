@@ -8,16 +8,12 @@ public class DefaultExceptionHandler : ICliExceptionHandler
     private readonly IConsole _console;
     private readonly IServiceProvider _serviceProvider;
 
-    /// <summary>
-    /// Initializes an instance of <see cref="DefaultExceptionHandler"/>.
-    /// </summary>
     public DefaultExceptionHandler(IConsole console, IServiceProvider serviceProvider)
     {
         _console = console;
         _serviceProvider = serviceProvider;
     }
 
-    /// <inheritdoc/>
     public bool HandleException(Exception ex)
     {
         IConsole console = _console;
@@ -59,9 +55,6 @@ public class DefaultExceptionHandler : ICliExceptionHandler
         }
     }
 
-    /// <summary>
-    /// Write an error message to the console.
-    /// </summary>
     private static void WriteError(IConsole console, string message)
     {
         console.Error.WithForegroundColor(ConsoleColor.Red, (error) => error.WriteLine(message));
