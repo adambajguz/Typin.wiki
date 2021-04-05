@@ -6,7 +6,7 @@ Services can be registerd using `ConfigureServices` or `UseStartup`.
 
 > You can use a command to list all services in the app: [source](https://github.com/adambajguz/Typin/blob/master/src/TypinExamples/TypinExamples.Infrastructure.TypinWeb/Commands/ServicesCommand.cs).
 
-Typin supports also `Scoped` services. A scope begins after parsing the console input, and ends with the command execution.
+Typin supports also `Scoped` services. A scope is defined as a lifetime of a command execution pipeline that includes directives handling.
 
 ```c#
 public static class Program
