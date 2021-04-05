@@ -3,39 +3,71 @@
 By default all exceptions are handled using `DefaultExceptionHandler` class instance. However, it is possible to customize the behavior with a custom implementation of `ICliExceptionHandler`.
 
 ``` c#
-    public class CustomExceptionHandler : ICliExceptionHandler
+public class DefaultExceptionHandler : ICliExceptionHandler
+{
+    private readonly IConsole _console;
+    private readonly IServiceProvider _serviceProvider;
+
+    /// <summary>
+    /// Initializes an instance of <see cref="DefaultExceptionHandler"/>.
+    /// </summary>
+    public DefaultExceptionHandler(IConsole console, IServiceProvider serviceProvider)
     {
-        public void HandleTypinException(ICliContext context, TypinException ex)
-        {
-            WriteError(context.Console, ex.ToString());
-            context.Console.Error.WriteLine();
+        _console = console;
+        _serviceProvider = serviceProvider;
+    }
 
-            ex.ShowHelp = false;
-        }
+    /// <inheritdoc/>
+    public bool HandleException(Exception ex)
+    {
+        IConsole console = _console;
 
-        public void HandleDirectiveException(ICliContext context, DirectiveException ex)
+        switch (ex)
         {
-            WriteError(context.Console, ex.ToString());
-            context.Console.Error.WriteLine();
-        }
+            // Swallow directive exceptions and route them to the console
+            case CommandException cx:
+                {
+                    WriteError(console, cx.Message);
 
-        public void HandleCommandException(ICliContext context, CommandException ex)
-        {
-            WriteError(context.Console, ex.ToString());
-            context.Console.Error.WriteLine();
-        }
+                    if (cx.ShowHelp)
+                    {
+                        (_serviceProvider.GetService(typeof(IHelpWriter)) as IHelpWriter)?.Write();
+                    }
+                }
+                return true;
 
-        public void HandleException(ICliContext context, Exception ex)
-        {
-            WriteError(context.Console, ex.ToString());
-            context.Console.Error.WriteLine();
-        }
+            // Swallow command exceptions and route them to the console
+            case DirectiveException dx:
+                {
+                    WriteError(console, dx.Message);
 
-        protected static void WriteError(IConsole console, string message)
-        {
-            console.WithForegroundColor(ConsoleColor.DarkRed, () => console.Error.WriteLine(message));
+                    if (dx.ShowHelp)
+                    {
+                        (_serviceProvider.GetService(typeof(IHelpWriter)) as IHelpWriter)?.Write();
+                    }
+                }
+                return true;
+
+            // This may throw exceptions which are useful only to the end-user
+            case TypinException tx:
+                WriteError(console, tx.Message);
+
+                return true;
+
+            default:
+                return false;
         }
     }
+
+    /// <summary>
+    /// Write an error message to the console.
+    /// </summary>
+    private static void WriteError(IConsole console, string message)
+    {
+        console.Error.WithForegroundColor(ConsoleColor.Red, (error) => error.WriteLine(message));
+        console.Error.WriteLine();
+    }
+}
 ```
 
 To register the custom exception handler use:
