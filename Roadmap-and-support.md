@@ -9,6 +9,7 @@ Typin 4.0 will focus on optimizations, further API improvements, and usage of so
 **Goals:**
  * Optimizations and usage of source code generators
  * GenericHost/TypinHost
+ * Command areas
 
 ## 🔨 Typin 3.1.x
 
@@ -17,6 +18,7 @@ Typin 3.1 will focus on optimizations, further API improvements, and usage of so
 **Goals:**
  * Dynamic commands
  * Custom type resolvers
+ * Interactive mode tests and testing approach for apps
 
 ***
 
