@@ -1,1 +1,1 @@
-`MemoryStreamWriter` is a simple wrapper over a `MemoryStream` for `VirtualConsole`.
+`MemoryStreamWriter` is a simple wrapper over a `MemoryStream` for `VirtualConsole`. It is extensively used in [Typin unit tests](https://github.com/adambajguz/Typin/tree/master/src/Typin/Typin.Tests).
