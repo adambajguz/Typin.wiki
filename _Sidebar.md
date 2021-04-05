@@ -12,6 +12,7 @@
       * [Argument syntax](https://github.com/adambajguz/Typin/wiki/Argument-syntax)
       * [Value conversion](https://github.com/adambajguz/Typin/wiki/Value-conversion)
       * [Multiple commands](https://github.com/adambajguz/Typin/wiki/Multiple-commands)
+  * [Help system](https://github.com/adambajguz/Typin/wiki/Help-system)
   * [Interactive mode](https://github.com/adambajguz/Typin/wiki/Interactive-mode)
   * [Directives](https://github.com/adambajguz/Typin/wiki/Directives)
       * [Defining custom directives](https://github.com/adambajguz/Typin/wiki/Defining-custom-directives)
