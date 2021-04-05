@@ -59,7 +59,7 @@ public sealed class ExampleMiddleware : IMiddleware
 
     public ExampleMiddleware (ILogger<ExampleMiddleware> logger)
     {
-         _logger = logger;
+        _logger = logger;
     }
 
     public async Task HandleAsync(ICliContext context, CommandPipelineHandlerDelegate next, CancellationToken cancellationToken)
