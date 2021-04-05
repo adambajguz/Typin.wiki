@@ -29,6 +29,7 @@
   * [Graceful cancellation](https://github.com/adambajguz/Typin/wiki/Graceful-cancellation)
   * [Dependency injection](https://github.com/adambajguz/Typin/wiki/Dependency-injection)
   * [Middleware pipeline](https://github.com/adambajguz/Typin/wiki/Middleware-pipeline)
+  * [Environment variables](https://github.com/adambajguz/Typin/wiki/Environment-variables)
   * [Unit testing](https://github.com/adambajguz/Typin/wiki/Unit-testing)
 
  **Utilities**
