@@ -83,7 +83,7 @@ Missing value for parameter <value>.
 | Property            | Parameters                                         | Options  | 
 | -------------------:| -------------------------------------------------- | -------- |
 | **Order**           | Parameters are identified by their relative order. | Options are identified by two dashes followed by their name, or a single dash followed by their short name (single character). |
-| **Required**        | Yes - can't be optional.                           | Yes/No - Options are usually optional (as evident by the name), but can be configured to be required as well. |
+| **Required**        | Always - can't be optional.                        | Yes/No - options are usually optional (as evident by the name), but can be configured to be required as well. |
 | **Name**            | Only used in help.                                 | Used to identify options while binding arguments. Must be longer than a single character (case-sensitive). |
 | **Short name**      | Not supported.                                     | Option short name (single character) can be optionally defined (case-sensitive).
 | **Value fallback**  | Not supported.                                     | Options can be configured to use the value of a variable from `IOptionFallbackProvider` as a fallback. |
