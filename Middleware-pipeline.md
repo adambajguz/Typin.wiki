@@ -65,9 +65,11 @@ public sealed class ExampleMiddleware : IMiddleware
     public async Task HandleAsync(ICliContext context, CommandPipelineHandlerDelegate next, CancellationToken cancellationToken)
     {
         context.Console.Output.WriteLine("-- Before command execution --");
+        _logger.LogInformation("Executing custom middleware");
 
         await next();
 
+        _logger.LogInformation("Finished executing custom middleware");
         _console.Output.WriteLine("-- After command execution-- ");
     }
 }
