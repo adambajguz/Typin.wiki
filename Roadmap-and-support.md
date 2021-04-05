@@ -29,7 +29,7 @@ Typin 2.x is good and stable, but it is not perfect. Typin 3.x.x will introduce 
  * autocompletion and history in interactive mode,
  * service to access execution scope.
 
-## Typin 1.0 _codename "The New Beginning"_
+## Typin 1.0 _"The New Beginning"_
 
 First official **Typin** release.
 
