@@ -4,7 +4,7 @@ Typin 4.0 will focus on optimizations, further API improvements, and usage of so
 
 ***
 
-## Typin 3.0.x _"Clean This Mess"_ **(CURRENT STABLE RELEASE)**
+## ✔️ Typin 3.0.x _"Clean This Mess"_ **(CURRENT STABLE RELEASE)**
 
 Typin 2.x is good and stable, but it is not perfect. Typin 3.x.x will introduce a very different but more consistent and flexible API.
 
