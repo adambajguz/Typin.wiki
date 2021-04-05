@@ -49,7 +49,7 @@ builder.AddDirective<PreviewDirective>();
 
 #### [interactive] aka execute command and start interactive 
 
-This directive executs a command, then starts an interactive mode. It is available only when interactive mode was added to application with `CliApplicationBuilder.RegisterMode`.
+This directive executs a command, then starts an interactive mode. It is available only when the interactive mode was added to the application with `InteractiveModeBuilderExtensions.UseInteractive`.
 
 If application runs in interactive mode (using the interactive command or [interactive] directive), it is possible to execute multiple commands in one processes. The application will run in a loop, constantly asking user for command input. This is useful for situations when it is necessary to execute multiple commands (since you don't have to constantly type dotnet ...). Furthermore, application context can be shared, which is useful when you have a db connection or startup takes very long. 
 
