@@ -3,7 +3,7 @@ Since Typin 3.0 an ability to define custom CLI modes was added. The changes inc
 - `ICliMode` - CLI mode definition abstraction with a single method - `ExecuteAsync` that passes command-line arguments from `RunAsync` and a command executor instance.
 - `ICliApplicationLifetime` - provides methods to switch and get current CLI mode. It also provides a `RequestStop` method that can be used to safely shutdown the app.
 
-> A mode in which the application has started can be obtained with `ApplicationConfiguration.StartupMode`. Only one mode can be marked as startup mode.
+> A mode in which the application has started can be obtained with `ApplicationConfiguration.StartupMode`. Only one mode can be marked as a startup mode, and if no mode was registered or none of the registered modes was marked as startup, [DirectMode](https://github.com/adambajguz/Typin/wiki/Direct-mode) will be registered.
 
 > CLI modes are always switched after executing a command, and they can abort stop requests.
 
