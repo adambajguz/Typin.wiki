@@ -33,7 +33,11 @@ With this basic setup, the user can execute your application and get a greeting 
 Hello world!
 ```
 
-### Help and version options
+### Options and parameters
+
+Commands may have parameters and options through `[CommandParameter]` and `[CommandOption]` - read more in [Binding arguments](https://github.com/adambajguz/Typin/wiki/Binding-arguments).
+
+#### Help and version options
 
 Out of the box, your application now also supports the built-in help and version options:
 
