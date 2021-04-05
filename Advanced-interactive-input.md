@@ -37,5 +37,3 @@ When advanced interactive input is used `builder.UseInteractiveMode(useAdvancedI
 | `Ctrl` + `↓`         | Move forward in the history.                        |
 
 > **Acknowledgments:** [ReadLine](https://github.com/tonerdo/readline) library was an inspiration for history and auto-completion in Typin. Its source code was partially used and modified to fit into Typin.
-
-````
