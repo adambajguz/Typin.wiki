@@ -16,18 +16,18 @@
   * [Directives](https://github.com/adambajguz/Typin/wiki/Directives)
       * [Defining custom directives](https://github.com/adambajguz/Typin/wiki/Defining-custom-directives)
   * [Help system](https://github.com/adambajguz/Typin/wiki/Help-system)
-
- **Advanced features**
-
   * [CLI modes](https://github.com/adambajguz/Typin/wiki/CLI-modes)
       * [Direct mode](https://github.com/adambajguz/Typin/wiki/Direct-mode)
       * [Interactive mode](https://github.com/adambajguz/Typin/wiki/Interactive-mode)
+          * [Advanced interactive input](https://github.com/adambajguz/Typin/wiki/Advanced-interactive-input)
+
+ **Advanced features**
+
   * [Reporting errors](https://github.com/adambajguz/Typin/wiki/Reporting-errors)
   * [Exception handling](https://github.com/adambajguz/Typin/wiki/Exception-handling)
   * [Graceful cancellation](https://github.com/adambajguz/Typin/wiki/Graceful-cancellation)
   * [Dependency injection](https://github.com/adambajguz/Typin/wiki/Dependency-injection)
   * [Middleware pipeline](https://github.com/adambajguz/Typin/wiki/Middleware-pipeline)
-  * [Advanced interactive input](https://github.com/adambajguz/Typin/wiki/Advanced-interactive-input)
   * [Unit testing](https://github.com/adambajguz/Typin/wiki/Unit-testing)
 
  **Utilities**
