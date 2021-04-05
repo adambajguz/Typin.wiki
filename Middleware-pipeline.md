@@ -55,11 +55,11 @@ It is also possible to using dependency injection in IMiddleware implementation 
 ``` c#
 public sealed class ExampleMiddleware : IMiddleware
 {
-    private readonly IConsole _console;
+    private readonly ILogger _logger;
 
-    public ExampleMiddleware (IConsole console)
+    public ExampleMiddleware (ILogger<ExampleMiddleware> logger)
     {
-        _console = console;
+         _logger = logger;
     }
 
     public async Task HandleAsync(ICliContext context, CommandPipelineHandlerDelegate next, CancellationToken cancellationToken)
