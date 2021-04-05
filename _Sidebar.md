@@ -13,13 +13,15 @@
       * [Value conversion](https://github.com/adambajguz/Typin/wiki/Value-conversion)
       * [Multiple commands](https://github.com/adambajguz/Typin/wiki/Multiple-commands)
   * [Help system](https://github.com/adambajguz/Typin/wiki/Help-system)
-  * [Interactive mode](https://github.com/adambajguz/Typin/wiki/Interactive-mode)
   * [Directives](https://github.com/adambajguz/Typin/wiki/Directives)
       * [Defining custom directives](https://github.com/adambajguz/Typin/wiki/Defining-custom-directives)
   * [Option fallback](https://github.com/adambajguz/Typin/wiki/Option-fallback)
 
  **Advanced features**
 
+  * [CLI modes](https://github.com/adambajguz/Typin/wiki/CLI-modes)
+      * [Direct mode](https://github.com/adambajguz/Typin/wiki/Direct-mode)
+      * [Interactive mode](https://github.com/adambajguz/Typin/wiki/Interactive-mode)
   * [Reporting errors](https://github.com/adambajguz/Typin/wiki/Reporting-errors)
   * [Exception handling](https://github.com/adambajguz/Typin/wiki/Exception-handling)
   * [Graceful cancellation](https://github.com/adambajguz/Typin/wiki/Graceful-cancellation)
@@ -29,6 +31,7 @@
   * [Unit testing](https://github.com/adambajguz/Typin/wiki/Unit-testing)
 
  **Utilities**
+
   * [ProgressTicker](https://github.com/adambajguz/Typin/wiki/Utilities-ProgressTicker)
   * [TableUtils](https://github.com/adambajguz/Typin/wiki/Utilities-TableUtils)
   * [TextUtils](https://github.com/adambajguz/Typin/wiki/Utilities-TextUtils)
