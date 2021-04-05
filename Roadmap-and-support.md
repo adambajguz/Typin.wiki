@@ -2,9 +2,15 @@
 > ✔️ - current and supported
 > ❌ - not supported, no updates will be provided
 
-## Typin 4.0.x
+## 🔨 Typin 3.1.x or 4.0.x
 
 Typin 4.0 will focus on optimizations, further API improvements, and usage of source code generators.
+
+**Goals:**
+ * Dynamic commands
+ * Optimizations and usage of source code generators
+ * GenericHost/TypinHost
+ * Custom type resolvers
 
 ***
 
