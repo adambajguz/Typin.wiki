@@ -80,15 +80,13 @@ Missing value for parameter <value>.
 
 Differences between parameters and options:
 
-| Property       | Parameters                                         | Options  | 
-| --------------:| -------------------------------------------------- | -------- |
-| Order          | Parameters are identified by their relative order. | Options are identified by two dashes followed by their name, or a single dash followed by their short name (single character). |
-| Required       | Yes - can't be optional.                           | Yes/No - Options are usually optional (as evident by the name), but can be configured to be required as well.       |
-| ICliContext    | Singleton                                          |          |
-
-
-- Parameters technically have a name, but it's only used in the help text.
-- Options can be configured to use the value of an variable from `IOptionFallbackProvider` as a fallback.
-- Both parameters and options can take multiple values, but such a parameter must be last in order to avoid ambiguity. Options are not limited in this aspect.
+| Property            | Parameters                                         | Options  | 
+| -------------------:| -------------------------------------------------- | -------- |
+| **Order**           | Parameters are identified by their relative order. | Options are identified by two dashes followed by their name, or a single dash followed by their short name (single character). |
+| **Required**        | Yes - can't be optional.                           | Yes/No - Options are usually optional (as evident by the name), but can be configured to be required as well. |
+| **Name**            | Only used in help.                                 | Used to identify options while binding arguments. Must be longer than a single character (case-sensitive). |
+| **Short name**      | Not supported.                                     | Option short name (single character) can be optionally defined (case-sensitive).
+| **Value fallback**  | Not supported.                                     | Options can be configured to use the value of a variable from `IOptionFallbackProvider` as a fallback. |
+| **Multiple values** | Yes, but such a parameter must be last in order to avoid ambiguity. Options are not limited in this aspect.                                                | Yes |
 
 As a general guideline, prefer to use parameters for required inputs that the command can't work without. Use options for non-required inputs, or when the command has too many required inputs, or when specifying the option name explicitly provides a better user experience.
