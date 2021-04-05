@@ -78,7 +78,7 @@ On the other hand, if the user fails to provide the required parameter, they wil
 Missing value for parameter <value>.
 ```
 
-Differences between parameters and options:
+### Differences between parameters and options
 
 | Property            | Parameters                                         | Options  | 
 | -------------------:| -------------------------------------------------- | -------- |
@@ -88,5 +88,9 @@ Differences between parameters and options:
 | **Short name**      | Not supported.                                     | Option short name (single character) can be optionally defined (case-sensitive).
 | **Value fallback**  | Not supported.                                     | Options can be configured to use the value of a variable from `IOptionFallbackProvider` as a fallback. |
 | **Multiple values** | Yes, but such a parameter must be last in order to avoid ambiguity. Options are not limited in this aspect.                                                | Yes |
+
+> When name isn't specified, kebab-cased property name is used instead.
+
+### Which one to use?
 
 As a general guideline, prefer to use parameters for required inputs that the command can't work without. Use options for non-required inputs, or when the command has too many required inputs, or when specifying the option name explicitly provides a better user experience.
