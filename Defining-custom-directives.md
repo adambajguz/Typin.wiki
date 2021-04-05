@@ -1,4 +1,4 @@
-To define a custom directive, just create a new class that implements the `IDirective` interface and annotate it with `[Directive]` attribute:
+To define a custom directive, just create a new class that implements the `IDirective` or `IPipelinedDirective` interface and annotate it with `[Directive]` attribute:
 
 ```c#
 [Directive("example", Description = "Example directive", InteractiveModeOnly = true)]
