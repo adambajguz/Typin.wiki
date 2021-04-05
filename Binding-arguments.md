@@ -80,8 +80,13 @@ Missing value for parameter <value>.
 
 Differences between parameters and options:
 
-- Parameters are identified by their relative order. Options are identified by two dashes followed by their name, or a single dash followed by their short name (single character).
-- Parameters can't be optional. Options are usually optional (as evident by the name), but can be configured to be required as well.
+| Property       | Parameters                                         | Options  | 
+| --------------:| -------------------------------------------------- | -------- |
+| Order          | Parameters are identified by their relative order. | Options are identified by two dashes followed by their name, or a single dash followed by their short name (single character). |
+| Required       | Yes - can't be optional.                           | Yes/No - Options are usually optional (as evident by the name), but can be configured to be required as well.       |
+| ICliContext    | Singleton                                          |          |
+
+
 - Parameters technically have a name, but it's only used in the help text.
 - Options can be configured to use the value of an variable from `IOptionFallbackProvider` as a fallback.
 - Both parameters and options can take multiple values, but such a parameter must be last in order to avoid ambiguity. Options are not limited in this aspect.
