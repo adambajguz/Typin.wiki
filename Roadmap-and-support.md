@@ -13,6 +13,7 @@ Typin 4.0 will focus on optimizations, further API improvements, and usage of so
 Typin 2.x is good and stable, but it is not perfect. Typin 3.x.x will introduce a very different but more consistent and flexible API.
 
 **Goals:**
+ * Typin.Core library
  * command execution flow redesign,
  * custom CLI modes support,
  * console IO redesign with targeted streams,
