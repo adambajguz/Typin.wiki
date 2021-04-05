@@ -1,1 +1,3 @@
 To maintain testability and immutability of environment varaibles values while application is running, Typin uses a special service `IEnvironmentVariablesAccessor` that can be used to access environment variables passed to `CliApplication.RunAsync` or read from the environment with `Environment.GetEnvironmentVariables()`.
+
+By default `IEnvironmentVariablesAccessor` is used in `EnvironmentVariableFallbackProvider` to provice a option fallback values when needed.
