@@ -55,7 +55,7 @@ If application runs in interactive mode (using the interactive command or [inter
 
 #### [!] aka execute default or scoped command
 
-Normally when application runs in interactive mode, an empty line does nothing; but `[!]` will override this behavior, executing a root or scoped command. This directive will also force default command execution when input contains default command parameter values equal to command/subcommand name.
+Normally when application runs in interactive mode, an empty line does nothing; but `[!]` will override this behavior, executing a root or scoped command. This directive WILL NOT force default command execution when input contains default command parameter values equal to command/subcommand name.
 
 #### [>] aka scope to command(s)
 
