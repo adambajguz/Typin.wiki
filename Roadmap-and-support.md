@@ -2,7 +2,7 @@
 > ✔️ - current and supported
 > ❌ - not supported, no updates will be provided
 
-## 🔨 4.0.x
+## 🔨 4.0.x _"Host"_
 
 Typin 4.0 will focus on optimizations, further API improvements, and usage of source code generators.
 
@@ -12,16 +12,22 @@ Typin 4.0 will focus on optimizations, further API improvements, and usage of so
  * Command areas
  * Cancellation token improvements (per scope, not in IConsole, injected to ExecuteAsync)
 
-## 🔨 Typin 3.1.x
+## 🔨 Typin 3.2.x _"Going dynamic"_
 
-Typin 3.1 will improve existing code and provide new functionality in a backwards compatible manner.
+Typin 3.2 will add dynamic command and batch mode in a backward-compatible manner.
 
 **Goals:**
  * Dynamic commands
- * Custom type resolvers
- * Interactive mode tests and testing approach for apps
  * Batch mode
- * Typin.Interactive NuGet package
+ * `Typin.Interactive` NuGet package
+
+## 🔨 Typin 3.1.x _"Custom converters"_
+
+Typin 3.1 will improve existing code and add long-awaited type converters.
+
+**Goals:**
+ * Custom type converters/binders
+ * Interactive mode tests and testing approach for apps
 
 ***
 
