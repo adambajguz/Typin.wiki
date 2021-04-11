@@ -61,7 +61,7 @@ Typin 2.x.x is good and stable, but it is not perfect. Typin 3.x.x will introduc
 
 ## ❌ Typin 1.0.x _"The New Beginning"_
 
-First official **Typin** release.
+First **Typin** release.
 
 **Goals:**
  * interactive mode,
