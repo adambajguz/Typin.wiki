@@ -12,7 +12,7 @@ Typin 4.0 will focus on optimizations, further API improvements, and usage of so
  * Command areas
  * Cancellation token improvements (per scope, not in IConsole, injected to ExecuteAsync)
 
-## 🔨 Typin 3.2.x _"Going dynamic"_
+## 🔨 Typin 3.2.x _"Going Dynamic"_
 
 Typin 3.2 will add dynamic command and batch mode in a backward-compatible manner.
 
@@ -21,7 +21,7 @@ Typin 3.2 will add dynamic command and batch mode in a backward-compatible manne
  * Batch mode
  * `Typin.Interactive` NuGet package
 
-## 🔨 Typin 3.1.x _"Custom converters"_
+## 🔨 Typin 3.1.x _"Custom Converters"_
 
 Typin 3.1 will improve existing code and add long-awaited type converters.
 
