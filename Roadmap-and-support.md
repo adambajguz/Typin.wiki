@@ -27,7 +27,7 @@ Typin 3.1 will improve existing code and add long-awaited type converters.
 
 **Goals:**
  * Custom type converters/binders
- * Interactive mode tests and testing approach for apps
+ * Interactive mode tests, benchmarks, and testing approach for apps
 
 ***
 
