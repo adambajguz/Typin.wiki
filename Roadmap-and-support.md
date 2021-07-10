@@ -2,32 +2,20 @@
 > ✔️ - current and supported
 > ❌ - not supported, no updates will be provided
 
-## 🔨 4.0.x _"Host"_
+## 🔨 Typin 4.0.x _"Host with dynamic commands"_
 
-Typin 4.0 will focus on optimizations, further API improvements, and usage of source code generators.
-
-**Goals:**
- * Optimizations and usage of source code generators,
- * GenericHost/TypinHost/CliHost,
- * Command areas,
- * Cancellation token improvements (per scope, not in `IConsole`, and injected to `ExecuteAsync`).
-
-## 🔨 Typin 3.2.x _"Going Dynamic"_
-
-Typin 3.2 will add dynamic command and batch mode in a backward-compatible manner.
+Typin 4.0 will add generic host, dynamic command, and batch mode.
 
 **Goals:**
+ * API simplification,
  * Dynamic commands,
  * Batch mode,
  * `Typin.Interactive` NuGet package.
-
-## 🔨 Typin 3.1.x _"Custom Converters"_
-
-Typin 3.1 will improve existing code and add long-awaited type converters.
-
-**Goals:**
+ * Optimizations and usage of source code generators,
+ * GenericHost usage,
+ * Command areas,
+ * Cancellation token improvements (per scope, not in `IConsole`, and injected to `ExecuteAsync`).
  * Custom type converters/binders
- * Interactive mode tests, benchmarks, and testing approach for apps
 
 ***
 
