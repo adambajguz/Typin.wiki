@@ -39,8 +39,6 @@ Typin 2.x.x is good and stable, but it is not perfect. Typin 3.x.x will introduc
  * console IO redesign with targeted streams,
  * middleware pipeline and directives redesign, including pipelined directives.
 
-***
-
 ## ❌ Typin 2.1.x _"Don't Negate"_
 
 **Goals:**
