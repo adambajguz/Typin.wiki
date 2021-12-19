@@ -2,7 +2,7 @@
 > ✔️ - current and supported
 > ❌ - not supported, no updates will be provided
 
-## 🔨 Typin 4.0.x _"Host with dynamic commands"_
+## 🔨 Typin 4.0.x _"Host With Dynamic Commands"_
 
 Typin 4.0 will add generic host, dynamic command, and batch mode.
 
@@ -19,7 +19,7 @@ Typin 4.0 will add generic host, dynamic command, and batch mode.
 
 ***
 
-## ✔️ Typin 3.1.x _"Binding converters"_ **(CURRENT STABLE RELEASE)**
+## ✔️ Typin 3.1.x _"Binding Converters"_ **(CURRENT STABLE RELEASE)**
 
 **Goals:**
  * Custom type converters/binders,
