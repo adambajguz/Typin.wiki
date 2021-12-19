@@ -28,7 +28,7 @@ Typin 4.0 will add generic host, dynamic command, and batch mode.
 
 ***
 
-## ✔️ Typin 3.0.x _"Clean This Mess"_
+## ❌ Typin 3.0.x _"Clean This Mess"_
 
 Typin 2.x.x is good and stable, but it is not perfect. Typin 3.x.x will introduce a very different but more consistent and flexible API.
 
