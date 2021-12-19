@@ -47,7 +47,7 @@ Typin 2.x.x is good and stable, but it is not perfect. Typin 3.x.x will introduc
  * negative numbers support,
  * support for strings with spaces by surrounding with `"` in interactive mode (to escape " type "").
 
-## ❌ Typin 2.0 _"Love for Extensibility"_
+## ❌ Typin 2.0.x _"Love for Extensibility"_
 
 **Goals:**
  * further dependency injection improvements, 
