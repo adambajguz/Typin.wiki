@@ -10,7 +10,7 @@
            * [Syntax](https://github.com/adambajguz/Typin/wiki/Argument-syntax)
            * [Binding values](https://github.com/adambajguz/Typin/wiki/Binding-arguments)
            * [Value conversion](https://github.com/adambajguz/Typin/wiki/Value-conversion)
-           * [Custom value/Binding converters](https://github.com/adambajguz/Typin/wiki/Binding-converters)
+           * [Custom/Binding converters](https://github.com/adambajguz/Typin/wiki/Binding-converters)
            * [Option fallback](https://github.com/adambajguz/Typin/wiki/Option-fallback)
       * [Multiple commands](https://github.com/adambajguz/Typin/wiki/Multiple-commands)
   * [Directives](https://github.com/adambajguz/Typin/wiki/Directives)
