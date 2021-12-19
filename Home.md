@@ -44,6 +44,7 @@ Since **Typin** has its roots in [CliFx](https://github.com/Tyrrrz/CliFx) you ma
 - Startup message color personalization through a callback method.
 - Console IO wrapper classes (`StandardStreamReader` and `StandardStreamWriter`) and IO interfaces.
 - Logging with `Microsoft.Extensions.Logging`.
+- Native support for `Half`, `DateOnly`, and `TimeOnly`.
 - Optional option names by providing a kebab case name.
 - Better char parsing: support for the following escape sequences: '\0', '\a', '\b', '\f', '\n', '\r', '\t', '\v', '\\\\', and Unicode escape e.g. \\u006A).
 - (more coming soon).
