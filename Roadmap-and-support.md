@@ -14,15 +14,15 @@ Typin 4.0 will add generic host, dynamic command, and batch mode.
  * Optimizations and usage of source code generators,
  * GenericHost usage,
  * Command areas,
- * Cancellation token improvements (per scope, not in `IConsole`, and injected to `ExecuteAsync`).
- * Custom type converters/binders
+ * Cancellation token improvements (per scope, not in `IConsole`, and injected to `ExecuteAsync`),
+ * Custom type converters/binders.
 
 ***
 
 ## ✔️ Typin 3.1.x _"Binding converters"_ **(CURRENT STABLE RELEASE)**
 
 **Goals:**
- * Binding converters,
+ * Custom type converters/binders,
  * Customizable interactive mode prompt,
  * .NET 6 support.
 
