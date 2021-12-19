@@ -19,7 +19,16 @@ Typin 4.0 will add generic host, dynamic command, and batch mode.
 
 ***
 
-## ✔️ Typin 3.0.x _"Clean This Mess"_ **(CURRENT STABLE RELEASE)**
+## ✔️ Typin 3.1.x _"Binding converters"_ **(CURRENT STABLE RELEASE)**
+
+**Goals:**
+ * Binding converters,
+ * Customizable interactive mode prompt,
+ * .NET 6 support.
+
+***
+
+## ✔️ Typin 3.0.x _"Clean This Mess"_
 
 Typin 2.x.x is good and stable, but it is not perfect. Typin 3.x.x will introduce a very different but more consistent and flexible API.
 
