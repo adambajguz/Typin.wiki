@@ -16,7 +16,12 @@ Parameters and options can have different underlying types:
 
 > When targeting .NET 5 or above `half` is also supported.
 
+> When targeting .NET 6 or above `DateOnly` and `TimeOnly` are also supported.
+
 When defining a parameter of an enumerable type, keep in mind that it has to be the only such parameter and it must be the last in order. Options, on the other hand, don't have this limitation.
+
+> Conversion of custom types is supported with [Custom/Binding converters](https://github.com/adambajguz/Typin/wiki/Binding-converters)
+
 
 Example command with an array-backed parameter:
 
